@@ -1,17 +1,17 @@
 {
   "total_works": 27,
-  "reported_completed_works": 10,
+  "reported_completed_works": 11,
   "verified_imported_works": null,
   "import_status": "Archive contains eight reported completed translations; GitHub root progress and De carne Christi I–XIX previously checked, XX–XXV and De praescriptione I–II saved separately; other imported GitHub works not individually checked",
-  "current_work": "De praescriptione haereticorum",
-  "completed_chapters": 44,
-  "total_chapters": 44,
+  "current_work": "De testimonio animae",
+  "completed_chapters": 6,
+  "total_chapters": 6,
   "next_chapter": null,
-  "new_fragment": "translations/uk/10_De_praescriptione_haereticorum_XLIV_UA.txt",
-  "reported_total_chapters": 297,
-  "reported_total_paragraphs": 2813,
-  "last_completed_work": "De praescriptione haereticorum",
-  "last_completed_work_chapters": 44,
+  "new_fragment": "translations/uk/11_De_testimonio_animae_VI_UA.txt",
+  "reported_total_chapters": 303,
+  "reported_total_paragraphs": 2854,
+  "last_completed_work": "De testimonio animae",
+  "last_completed_work_chapters": 6,
   "current_work_status": "draft_complete",
-  "next_action": "Select next unfinished work from original 27-work archive inventory; verify order before beginning"
+  "next_action": "12. Adversus Valentinianos, chapter I (archive inventory verified)"
 }
