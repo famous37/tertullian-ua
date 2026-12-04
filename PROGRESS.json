@@ -1,15 +1,17 @@
 {
   "total_works": 27,
-  "reported_completed_works": 9,
+  "reported_completed_works": 10,
   "verified_imported_works": null,
   "import_status": "Archive contains eight reported completed translations; GitHub root progress and De carne Christi I–XIX previously checked, XX–XXV and De praescriptione I–II saved separately; other imported GitHub works not individually checked",
   "current_work": "De praescriptione haereticorum",
-  "completed_chapters": 34,
+  "completed_chapters": 44,
   "total_chapters": 44,
-  "next_chapter": 35,
-  "new_fragment": "translations/uk/10_De_praescriptione_haereticorum_XXXIV_UA.txt",
-  "reported_total_chapters": 287,
-  "reported_total_paragraphs": 2728,
-  "last_completed_work": "De carne Christi",
-  "last_completed_work_chapters": 25
+  "next_chapter": null,
+  "new_fragment": "translations/uk/10_De_praescriptione_haereticorum_XLIV_UA.txt",
+  "reported_total_chapters": 297,
+  "reported_total_paragraphs": 2813,
+  "last_completed_work": "De praescriptione haereticorum",
+  "last_completed_work_chapters": 44,
+  "current_work_status": "draft_complete",
+  "next_action": "Select next unfinished work from original 27-work archive inventory; verify order before beginning"
 }
