@@ -1,14 +1,13 @@
 {
   "total_works": 27,
-  "verified_imported_works": 0,
-  "legacy_checkpoint": {
-    "archive": "Tertullian_UA_Latin_progress_44.zip",
-    "reported_completed_works": 8,
-    "work": "De carne Christi",
-    "reported_completed_chapters": 19,
-    "next_chapter": 20,
-    "total_chapters": 25,
-    "verified": false
-  },
-  "status": "awaiting archive import"
+  "reported_completed_works": 8,
+  "verified_imported_works": null,
+  "import_status": "Root progress log and chapters I–XIX verified accessible; other works not individually checked",
+  "current_work": "De carne Christi",
+  "completed_chapters": 20,
+  "total_chapters": 25,
+  "next_chapter": 21,
+  "new_fragment": "translations/uk/09_De_carne_Christi_XX_UA.txt",
+  "reported_total_chapters": 248,
+  "reported_total_paragraphs": 2432
 }
