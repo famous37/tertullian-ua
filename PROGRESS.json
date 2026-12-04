@@ -12,14 +12,12 @@
   "reported_total_paragraphs": 2947,
   "last_completed_work": "Adversus Valentinianos",
   "last_completed_work_chapters": 39,
-  "current_work_status": "draft_complete_pending_latin_collation",
-  "next_action": "Collate Adversus Valentinianos II–VIII directly against Latin, then identify work 13 from original 27-work list",
-  "pending_latin_collation": [
-    "Adversus Valentinianos II",
-    "Adversus Valentinianos III–V",
-    "Adversus Valentinianos VI–VIII"
-  ],
-  "intermediary_draft_paragraphs": 3,
+  "current_work_status": "draft_complete_latin_collation_done",
+  "next_action": "Adversus Hermogenem I (work 13 in original archive list)",
+  "pending_latin_collation": [],
+  "intermediary_draft_paragraphs": 0,
   "latest_direct_latin_translation": "Adversus Valentinianos XXIV–XXXIX (CSEL 47, pp. 200–213)",
-  "latest_batch_paragraphs": 40
+  "latest_batch_paragraphs": 40,
+  "latest_collation": "Adversus Valentinianos II–VIII (CSEL 47 pp. 178–186), 31 numbered paragraphs",
+  "next_work": "Adversus Hermogenem"
 }
