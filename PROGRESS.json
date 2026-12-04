@@ -1,0 +1,14 @@
+{
+  "total_works": 27,
+  "verified_imported_works": 0,
+  "legacy_checkpoint": {
+    "archive": "Tertullian_UA_Latin_progress_44.zip",
+    "reported_completed_works": 8,
+    "work": "De carne Christi",
+    "reported_completed_chapters": 19,
+    "next_chapter": 20,
+    "total_chapters": 25,
+    "verified": false
+  },
+  "status": "awaiting archive import"
+}
