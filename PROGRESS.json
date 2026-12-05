@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Marcionem II: repeat digital Latin editorial pass",
+  "next_action": "Adversus Marcionem II: continue Latin editorial pass of remaining passages",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -365,8 +365,21 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem II: repeat digital Latin editorial pass",
-    "in_progress": null,
+    "next": "Adversus Marcionem II: continue Latin editorial pass of remaining passages",
+    "in_progress": {
+      "work": "Adversus Marcionem II",
+      "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
+      "canonical_files_checked": 4,
+      "chapter_headings_checked": 29,
+      "paragraph_markers_checked": 142,
+      "text_replacements": 22,
+      "numbering_errors": 0,
+      "empty_paragraphs": 0,
+      "date": "2026-12-05",
+      "notes": "notes/Adversus_Marcionem_II_editorial_2026-12-05.md",
+      "scope": "Targeted corrections across all four canonical files, not yet a chapter-by-chapter editorial pass; excluded from completed-block counters.",
+      "next": "Continue selected Latin review of remaining passages in book II."
+    },
     "marcion_books_editorially_reviewed": 1
   },
   "outside_original_archive": [
