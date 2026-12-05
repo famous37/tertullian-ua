@@ -91,3 +91,10 @@
 - Checked 63 paragraphs across six chapters against the digital Reifferscheid–Wissowa CSEL 20 Latin text; applied 50 recorded replacements and added 15 note groups.
 - Preserved the I.1 lacuna, authorial biblical variants, ancient medical metaphors and the distinction between martyrdom and military imagery.
 - Verified all 15 chapter headings and 149 sequential nonempty paragraphs after saving. Next: VII–XV (86 paragraphs). Printed apparatus and independent review remain pending.
+
+## 2026-12-05 — Scorpiace VII–XV editorial pass
+
+- Reviewed 86 remaining paragraphs in nine chapters against Reifferscheid–Wissowa digital Latin; 56 replacements, five subsequent refinements (one in I.1), and 21 additional note groups.
+- Preserved authorial scriptural variants and marked problematic readings in IX.12, X.6, XI.8 and XV.6; explained the reference to Thessalonians with Philippians quotations in XIII.9.
+- Verified 15 chapter headings and all 149 sequential nonempty paragraphs after saving. Recorded editorial pass complete: 111 replacements/refinements, 36 note groups.
+- Corpus recorded digital review: 6 distinct works, 145 chapters, 1,577 paragraphs. Next: De resurrectione carnis (I–LXIII). Printed apparatus and independent review remain pending.
