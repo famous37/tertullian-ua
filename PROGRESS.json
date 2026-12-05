@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "De praescriptione haereticorum XXII–XLIV: continue digital Latin editorial pass",
+  "next_action": "De testimonio animae: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 9,
-    "digital_latin_collated_paragraphs": 2457,
-    "digital_latin_collated_chapters": 253,
+    "digital_latin_collated_works": 10,
+    "digital_latin_collated_paragraphs": 2813,
+    "digital_latin_collated_chapters": 297,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -274,25 +274,32 @@
         "independent_review_pending": true,
         "scope": "Selected digital editorial pass across all chapters, not exhaustive independent critical collation; all seven canonical text files structurally checked.",
         "notes": "notes/De_carne_Christi_editorial_2026-12-05.md"
+      },
+      {
+        "work": "De praescriptione haereticorum",
+        "source": "R. F. Refoulé, Sources Chrétiennes 46 (1957), Tertullian Project digital Latin transcription",
+        "chapters": 44,
+        "paragraphs": 356,
+        "translation_refinements": 126,
+        "additional_note_groups": 53,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "Selected digital editorial pass across all chapters; 43 saved canonical files structurally checked, not exhaustive independent critical collation.",
+        "notes": "notes/De_praescriptione_haereticorum_editorial_2026-12-05.md",
+        "latest_batch": {
+          "range": "XXII–XLIV",
+          "chapters": 23,
+          "paragraphs": 202,
+          "translation_refinements": 79,
+          "additional_note_groups": 34
+        }
       }
     ],
-    "next": "De praescriptione haereticorum XXII–XLIV: continue digital Latin editorial pass",
-    "in_progress": {
-      "work": "De praescriptione haereticorum",
-      "source": "Tertullian Project digital Latin text",
-      "range": "I–XXI",
-      "chapters": 21,
-      "total_chapters": 44,
-      "paragraphs": 154,
-      "translation_refinements": 47,
-      "additional_note_groups": 19,
-      "scope": "Selected digital editorial pass; numbering markers preserved during writes; complete saved-file recount pending.",
-      "notes": "notes/De_praescriptione_haereticorum_editorial_2026-12-05.md",
-      "printed_apparatus_pending": true,
-      "independent_review_pending": true,
-      "next": "XXII–XLIV",
-      "date": "2026-12-05"
-    }
+    "next": "De testimonio animae: repeat digital Latin editorial pass",
+    "in_progress": null
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
