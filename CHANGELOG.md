@@ -85,3 +85,9 @@
 - All 14 chapters and 191 paragraph markers checked after saving, with zero numbering errors or empty paragraphs.
 - Recorded digital editorial pass complete: 104 replacements and 38 note groups in total. Exhaustive printed apparatus collation and independent review remain pending.
 - Corpus recorded digital review: 5 distinct works, 130 chapters, 1,428 paragraphs. Next: Scorpiace.
+
+## 2026-12-05 — Scorpiace I–VI editorial pass
+
+- Checked 63 paragraphs across six chapters against the digital Reifferscheid–Wissowa CSEL 20 Latin text; applied 50 recorded replacements and added 15 note groups.
+- Preserved the I.1 lacuna, authorial biblical variants, ancient medical metaphors and the distinction between martyrdom and military imagery.
+- Verified all 15 chapter headings and 149 sequential nonempty paragraphs after saving. Next: VII–XV (86 paragraphs). Printed apparatus and independent review remain pending.
