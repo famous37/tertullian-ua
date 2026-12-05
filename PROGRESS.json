@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem: synchronize aggregate files I–IV; sequential paragraph-by-paragraph Latin and apparatus collation",
+    "next": "Adversus Marcionem: sequential paragraph-by-paragraph Latin and apparatus collation",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -394,7 +394,7 @@
         "notes/Adversus_Marcionem_III_I-VII_editorial_2026-12-05.md",
         "notes/Adversus_Marcionem_III_VIII-XXIV_editorial_2026-12-05.md"
       ],
-      "next": "IV.1–6 and remaining sequential verification II–III",
+      "next": "Sequential critical collation",
       "scope": "Selected corrections across all five canonical files; not counted as completed editorial block or full collation."
     },
     "marcion_iv_in_progress": {
@@ -414,8 +414,8 @@
         "notes/Adversus_Marcionem_IV_XXIV-XXVIII_editorial_2026-12-05.md",
         "notes/Adversus_Marcionem_IV_XXIX-XLIII_editorial_2026-12-05.md"
       ],
-      "scope": "Selected digital editorial pass covers all chapter ranges; structural paragraph check, not exhaustive sequential collation; aggregate unchanged",
-      "next": "V.1–3",
+      "scope": "Selected digital editorial pass covers all chapter ranges; structural paragraph check, not exhaustive sequential collation; aggregate synchronized 2026-12-06",
+      "next": "Sequential critical collation",
       "latest_batch": {
         "chapters": 15,
         "paragraphs": 149,
@@ -455,9 +455,49 @@
       "canonical_files": 36,
       "date": "2026-12-06",
       "scope": "All chapter ranges covered by selected editorial review; cumulative structural counts from recorded passes, not fresh full-work collation",
-      "aggregate_sync_pending": true,
+      "aggregate_sync_pending": false,
       "full_sequential_collation_pending": true,
-      "independent_review_pending": true
+      "independent_review_pending": true,
+      "aggregate_sync_date": "2026-12-06"
+    },
+    "marcion_aggregate_sync": {
+      "date": "2026-12-06",
+      "books": 4,
+      "canonical_files": 28,
+      "chapters": 125,
+      "paragraphs": 950,
+      "changed_paragraphs": 221,
+      "all_bodies_equal": true,
+      "numbering_errors": 0,
+      "empty_paragraphs": 0,
+      "notes": "notes/Adversus_Marcionem_aggregate_sync_2026-12-06.md",
+      "scope": "Exact aggregate synchronization against canonical fragments; not source-language collation; Book V has no aggregate.",
+      "details": [
+        {
+          "book": "I",
+          "chapters": 29,
+          "paragraphs": 169,
+          "changed": 27
+        },
+        {
+          "book": "II",
+          "chapters": 29,
+          "paragraphs": 142,
+          "changed": 36
+        },
+        {
+          "book": "III",
+          "chapters": 24,
+          "paragraphs": 162,
+          "changed": 44
+        },
+        {
+          "book": "IV",
+          "chapters": 43,
+          "paragraphs": 477,
+          "changed": 114
+        }
+      ]
     }
   },
   "outside_original_archive": [
