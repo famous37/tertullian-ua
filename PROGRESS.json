@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem IV.29–32; remaining sequential collation II–III",
+    "next": "Adversus Marcionem V.1–3; remaining sequential collation II–IV",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -398,12 +398,12 @@
       "scope": "Selected corrections across all five canonical files; not counted as completed editorial block or full collation."
     },
     "marcion_iv_in_progress": {
-      "work": "Adversus Marcionem IV.1–28",
+      "work": "Adversus Marcionem IV.1–43",
       "source": "The Latin Library (IV.1–8); Evans 1972 Latin and English mirror at Roger Pearse and The Latin Library (IV.9–14)",
-      "canonical_files_checked": 11,
-      "chapter_headings_checked": 28,
-      "paragraph_markers_checked": 328,
-      "text_replacements": 103,
+      "canonical_files_checked": 16,
+      "chapter_headings_checked": 43,
+      "paragraph_markers_checked": 477,
+      "text_replacements": 145,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
       "date": "2026-12-05",
@@ -411,15 +411,16 @@
         "notes/Adversus_Marcionem_IV_I-VIII_editorial_2026-12-05.md",
         "notes/Adversus_Marcionem_IV_IX-XIV_editorial_2026-12-05.md",
         "notes/Adversus_Marcionem_IV_XV-XXIII_editorial_2026-12-05.md",
-        "notes/Adversus_Marcionem_IV_XXIV-XXVIII_editorial_2026-12-05.md"
+        "notes/Adversus_Marcionem_IV_XXIV-XXVIII_editorial_2026-12-05.md",
+        "notes/Adversus_Marcionem_IV_XXIX-XLIII_editorial_2026-12-05.md"
       ],
-      "scope": "Selected digital Latin editorial review; aggregate unchanged; full critical collation pending",
-      "next": "IV.29–32",
+      "scope": "Selected digital editorial pass covers all chapter ranges; structural paragraph check, not exhaustive sequential collation; aggregate unchanged",
+      "next": "V.1–3",
       "latest_batch": {
-        "chapters": 5,
-        "paragraphs": 64,
-        "text_replacements": 24,
-        "note_groups": 11
+        "chapters": 15,
+        "paragraphs": 149,
+        "text_replacements": 42,
+        "note_groups": 17
       }
     }
   },
