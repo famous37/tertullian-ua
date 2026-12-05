@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Iudaeos: repeat digital Latin editorial pass",
+  "next_action": "Adversus Iudaeos IX–XIV: digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -182,8 +182,25 @@
         "scope": "digital editorial pass; unresolved X.2–3 and XXIII.1, 5 flagged"
       }
     ],
-    "next": "Adversus Iudaeos: repeat digital Latin editorial pass",
-    "in_progress": null
+    "next": "Adversus Iudaeos IX–XIV: digital Latin editorial pass",
+    "in_progress": {
+      "work": "Adversus Iudaeos",
+      "source": "Hermann Tränkle 1964, Tertullian Project digital transcription, CCSL paragraph numbering",
+      "completed_chapters": 8,
+      "total_chapters": 14,
+      "completed_paragraphs": 84,
+      "total_paragraphs": 191,
+      "translation_refinements": 56,
+      "additional_note_groups": 20,
+      "numbering_errors": 0,
+      "empty_paragraphs": 0,
+      "latest_range": "I–VIII",
+      "next_range": "IX–XIV",
+      "notes": "notes/Adversus_Iudaeos_editorial_2026-12-05.md",
+      "date": "2026-12-05",
+      "printed_apparatus_pending": true,
+      "independent_review_pending": true
+    }
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
