@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem V.8–10; remaining sequential collation II–IV",
+    "next": "Adversus Marcionem: synchronize aggregate files I–IV; sequential paragraph-by-paragraph Latin and apparatus collation",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -424,26 +424,40 @@
       }
     },
     "marcion_v_in_progress": {
-      "work": "Adversus Marcionem V.1–7",
+      "work": "Adversus Marcionem V.1–21",
       "source": "Evans 1972 Latin and The Latin Library",
-      "canonical_files_checked": 3,
-      "chapter_headings_checked": 7,
-      "paragraph_markers_checked": 80,
-      "text_replacements": 40,
+      "canonical_files_checked": 8,
+      "chapter_headings_checked": 21,
+      "paragraph_markers_checked": 240,
+      "text_replacements": 100,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "notes": [
-        "notes/Adversus_Marcionem_V_I-VII_editorial_2026-12-05.md"
+        "notes/Adversus_Marcionem_V_I-VII_editorial_2026-12-05.md",
+        "notes/Adversus_Marcionem_V_VIII-XXI_editorial_2026-12-06.md"
       ],
-      "scope": "Targeted Latin comparison and structural checks, not exhaustive critical collation",
-      "next": "V.8–10",
+      "scope": "Selected editorial pass covers all chapters; all eight files re-read and structurally checked; not exhaustive critical collation",
+      "next": "Sequential critical collation",
       "latest_batch": {
-        "chapters": 7,
-        "paragraphs": 80,
-        "text_replacements": 40,
-        "note_groups": 13
+        "chapters": 14,
+        "paragraphs": 160,
+        "text_replacements": 60,
+        "note_groups": 14
       }
+    },
+    "marcion_selected_chapter_coverage": {
+      "books": 5,
+      "chapters": 146,
+      "total_chapters": 146,
+      "paragraph_markers_recorded_across_passes": 1190,
+      "text_replacement_operations_recorded": 387,
+      "canonical_files": 36,
+      "date": "2026-12-06",
+      "scope": "All chapter ranges covered by selected editorial review; cumulative structural counts from recorded passes, not fresh full-work collation",
+      "aggregate_sync_pending": true,
+      "full_sequential_collation_pending": true,
+      "independent_review_pending": true
     }
   },
   "outside_original_archive": [
