@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Scorpiace VII–XV: repeat digital Latin editorial pass",
+  "next_action": "De resurrectione carnis: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 5,
-    "digital_latin_collated_paragraphs": 1428,
-    "digital_latin_collated_chapters": 130,
+    "digital_latin_collated_works": 6,
+    "digital_latin_collated_paragraphs": 1577,
+    "digital_latin_collated_chapters": 145,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -201,28 +201,31 @@
           "translation_refinements": 48,
           "additional_note_groups": 18
         }
+      },
+      {
+        "work": "Scorpiace",
+        "source": "A. Reifferscheid and G. Wissowa, CSEL 20 (1890), Tertullian Project digital transcription, 2003",
+        "chapters": 15,
+        "paragraphs": 149,
+        "translation_refinements": 111,
+        "additional_note_groups": 36,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "recorded digital editorial pass; selected textual and linguistic corrections; not independent exhaustive critical collation",
+        "notes": "notes/Scorpiace_editorial_2026-12-05.md",
+        "latest_batch": {
+          "chapters": 9,
+          "paragraphs": 86,
+          "translation_refinements": 61,
+          "additional_note_groups": 21
+        }
       }
     ],
-    "next": "Scorpiace VII–XV: repeat digital Latin editorial pass",
-    "in_progress": {
-      "work": "Scorpiace",
-      "source": "A. Reifferscheid and G. Wissowa, CSEL 20 (1890), Tertullian Project digital text",
-      "completed_chapters": 6,
-      "total_chapters": 15,
-      "completed_paragraphs": 63,
-      "total_paragraphs": 149,
-      "translation_refinements": 50,
-      "additional_note_groups": 15,
-      "numbering_errors": 0,
-      "empty_paragraphs": 0,
-      "latest_range": "I–VI",
-      "next_range": "VII–XV",
-      "notes": "notes/Scorpiace_editorial_2026-12-05.md",
-      "date": "2026-12-05",
-      "printed_apparatus_pending": true,
-      "independent_review_pending": true,
-      "scope": "digital editorial pass of I–VI with selected textual and linguistic corrections"
-    }
+    "next": "De resurrectione carnis: repeat digital Latin editorial pass",
+    "in_progress": null
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
