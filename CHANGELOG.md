@@ -133,3 +133,9 @@
 - Selected review against Tertullian Project Latin text, 21 chapters containing 154 numbered paragraphs in inspected files; 47 recorded replacements in 20 files, 19 groups of notes. Chapter and paragraph markers preserved on all writes; full saved-file recount pending.
 - Corrected subject in II.5, distinction between strengthening a doubting person and strengthening doubt in XVIII.1, and viva voce syntax in XXI.3. Documented legal terminology, rule of faith and early apostolic tradition.
 - Completed-work totals unchanged. Next XXII–XLIV; printed apparatus and independent review pending.
+
+## 2026-12-05 — De praescriptione haereticorum XXII–XLIV
+
+- Completed the selected digital editorial pass, using Refoulé (SC 46, 1957) digital Latin. Final block: 23 chapters, 202 paragraphs, 79 recorded replacements (including four follow-up refinements), 34 new groups of notes. Clarified Apelles's account at XXXIV.4, documented chronological uncertainty at XXX.2 and the lacuna at XLIV.15.
+- Re-read all 43 canonical files: 44 chapter headings, 356 sequential nonempty paragraph markers; no numbering errors. Subsequent four stylistic changes preserved all markers. Total 126 replacements and 53 note groups across both blocks.
+- Corpus: 10 works, 297 chapters, 2,813 paragraphs in completed selected editorial blocks. Next De testimonio animae. Printed apparatus and independent review remain pending.
