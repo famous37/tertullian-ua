@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem: sequential paragraph-by-paragraph Latin and apparatus collation",
+    "next": "Adversus Marcionem I.13–21: sequential paragraph-by-paragraph Latin comparison",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -497,7 +497,33 @@
           "paragraphs": 477,
           "changed": 114
         }
-      ]
+      ],
+      "latest_resync": {
+        "book": "I",
+        "date": "2026-12-06",
+        "paragraphs": 169,
+        "commit": "d2131290ec32eec8d82cc301c94e4c4248b133a9"
+      }
+    },
+    "marcion_sequential_review": {
+      "date": "2026-12-06",
+      "source": "Evans 1972 Book I Latin and visible digital apparatus, pp. 2–32",
+      "book": "I",
+      "range": "I.1–12",
+      "chapters": 12,
+      "paragraphs": 67,
+      "total_chapters": 146,
+      "total_paragraphs": 1190,
+      "text_replacement_operations": 24,
+      "restored_omitted_clauses": 1,
+      "numbering_errors": 0,
+      "empty_paragraphs": 0,
+      "aggregate_resynchronized": true,
+      "notes": [
+        "notes/Adversus_Marcionem_I_I-XII_sequential_2026-12-06.md"
+      ],
+      "next": "I.13–21",
+      "scope": "Sequential comparison of each of 67 paragraphs in this range; independent review and complete printed apparatus pending"
     }
   },
   "outside_original_archive": [
