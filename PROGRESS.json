@@ -2,7 +2,7 @@
   "total_works": 27,
   "reported_completed_works": 27,
   "verified_imported_works": null,
-  "import_status": "Archive contains eight reported completed translations; GitHub root progress and De carne Christi I–XIX previously checked, XX–XXV and De praescriptione I–II saved separately; other imported GitHub works not individually checked",
+  "import_status": "Ten root-level Ukrainian translation files (positions 01–09, including two books of Ad nationes) read and chapter headings checked on 2026-12-05; full Latin comparison pending except Ad Scapulam.",
   "current_work": "Ad uxorem",
   "completed_chapters": 16,
   "total_chapters": 16,
@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Audit all 27 archive positions and previously imported translations; collate against Latin critical editions; resolve outstanding corrupt readings and verify biblical references before publication",
+  "next_action": "Verify Apologeticum and imported works against digital Latin; reconcile marker counts; then printed apparatus and biblical index",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -102,5 +102,40 @@
     "25": "De cultu feminarum I"
   },
   "paragraph_count_scope": "Reported corpus total includes differing historical and editorial paragraph divisions; not a uniform critical-edition count",
-  "archive_translation_status": "all 27 planned positions reported translated; verification of previously imported works and full critical collation remain pending"
+  "archive_translation_status": "all 27 planned positions reported translated; verification of previously imported works and full critical collation remain pending",
+  "structural_audit": {
+    "date": "2026-12-05",
+    "manifest": "CORPUS_MANIFEST.json",
+    "translation_txt_files": 168,
+    "canonical_files": 164,
+    "alternate_aggregate_files": 4,
+    "book_units": 33,
+    "filename_chapter_coverage": 796,
+    "missing_declared_chapters": 0,
+    "scope": "filename ranges, not complete textual verification"
+  },
+  "editorial_review": {
+    "digital_latin_collated_works": 1,
+    "digital_latin_collated_paragraphs": 31,
+    "digital_latin_collated_chapters": 5,
+    "completed": [
+      {
+        "work": "Ad Scapulam",
+        "source": "E. Dekkers 1954 digital transcription",
+        "chapters": 5,
+        "paragraphs": 31,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true
+      }
+    ],
+    "next": "Verify Apologeticum and imported works against digital Latin; reconcile marker counts; then printed apparatus and biblical index"
+  },
+  "outside_original_archive": [
+    "De exhortatione castitatis",
+    "De fuga in persecutione",
+    "De ieiunio adversus psychicos",
+    "De monogamia",
+    "De virginibus velandis"
+  ]
 }
