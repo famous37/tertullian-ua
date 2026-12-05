@@ -127,3 +127,9 @@
 
 - Selected digital editorial review against Evans 1956 across 25 chapters containing 167 paragraphs, with 88 recorded replacements/refinements (including follow-up revisions) and 40 note groups. Preserved the authorial singular John 1:13, the original paradox of V.4 and historical positions in XXIII; documented uncertain readings in XXIV.3.
 - Re-read all seven saved canonical text files and checked chapter headings and sequential nonempty paragraphs: no structural errors. Corpus: 9 works, 253 chapters, 2,457 paragraphs in completed editorial blocks. Next De praescriptione haereticorum. Printed apparatus and independent review remain pending.
+
+## 2026-12-05 — De praescriptione haereticorum I–XXI
+
+- Selected review against Tertullian Project Latin text, 21 chapters containing 154 numbered paragraphs in inspected files; 47 recorded replacements in 20 files, 19 groups of notes. Chapter and paragraph markers preserved on all writes; full saved-file recount pending.
+- Corrected subject in II.5, distinction between strengthening a doubting person and strengthening doubt in XVIII.1, and viva voce syntax in XXI.3. Documented legal terminology, rule of faith and early apostolic tradition.
+- Completed-work totals unchanged. Next XXII–XLIV; printed apparatus and independent review pending.
