@@ -31,3 +31,10 @@
 2026-12-04: Adversus Valentinianos XXIV–XXXIX — 16 розділів, 40 нумерованих параграфів. Переклад безпосередньо з латинського CSEL 47 (1906), с. 200–213, зіставлено з The Latin Library. Первинний переклад усіх 39 розділів наявний, але II–VIII ще потребують прямого латинського звірення. Позначено лакуни, різночитання та проблемні місця; незалежної редакції немає. Наступне завдання — звірення II–VIII, потім позиція 13.
 
 2026-12-04: заново перекладено й звірено Adversus Valentinianos II–VIII (7 розділів, 31 нумерованих параграфів) безпосередньо з CSEL 47, с. 178–186, зіставлено з The Latin Library. Три файли замінено; відновлено пропуски, виправлено імена, позначено лакуни та варіанти. Чергу латинського звірення II–VIII закрито. Заявлені загальні лічильники не збільшувалися, оскільки це редакція вже врахованих розділів, а попередній спосіб обліку параграфів потребує аудиту. Незалежна коректура не проведена. Наступний твір за вихідним списком — Adversus Hermogenem (позиція 13), I.
+
+## 2026-12-05 — Corpus audit and Ad Scapulam collation
+
+- 168 translation files inventoried; 164 canonical files and four alternative Marcion aggregates.
+- Manifest covers 796 declared chapters across 33 book units; no filename-range gaps or overlaps.
+- Ad Scapulam I–V (31 paragraphs): digital Dekkers Latin checked; translation and notes revised.
+- README, progress registry, historical status file and browser tracker updated; critical apparatus and independent review pending.
