@@ -540,43 +540,43 @@
           "path": "translations/uk/12_Adversus_Valentinianos_I_UA.txt",
           "first": 1,
           "last": 1,
-          "bytes": 4785
+          "bytes": 4825
         },
         {
           "path": "translations/uk/12_Adversus_Valentinianos_II_UA.txt",
           "first": 2,
           "last": 2,
-          "bytes": 3870
+          "bytes": 4053
         },
         {
           "path": "translations/uk/12_Adversus_Valentinianos_III-V_UA.txt",
           "first": 3,
           "last": 5,
-          "bytes": 10296
+          "bytes": 10494
         },
         {
           "path": "translations/uk/12_Adversus_Valentinianos_VI-VIII_UA.txt",
           "first": 6,
           "last": 8,
-          "bytes": 13727
+          "bytes": 13943
         },
         {
           "path": "translations/uk/12_Adversus_Valentinianos_IX-XIV_UA.txt",
           "first": 9,
           "last": 14,
-          "bytes": 21787
+          "bytes": 22013
         },
         {
           "path": "translations/uk/12_Adversus_Valentinianos_XV-XXIII_UA.txt",
           "first": 15,
           "last": 23,
-          "bytes": 21576
+          "bytes": 21543
         },
         {
           "path": "translations/uk/12_Adversus_Valentinianos_XXIV-XXXIX_UA.txt",
           "first": 24,
           "last": 39,
-          "bytes": 35276
+          "bytes": 35724
         }
       ],
       "alternate_aggregate_files": [],
