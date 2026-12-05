@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "De praescriptione haereticorum: repeat digital Latin editorial pass",
+  "next_action": "De praescriptione haereticorum XXII–XLIV: continue digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -276,8 +276,23 @@
         "notes": "notes/De_carne_Christi_editorial_2026-12-05.md"
       }
     ],
-    "next": "De praescriptione haereticorum: repeat digital Latin editorial pass",
-    "in_progress": null
+    "next": "De praescriptione haereticorum XXII–XLIV: continue digital Latin editorial pass",
+    "in_progress": {
+      "work": "De praescriptione haereticorum",
+      "source": "Tertullian Project digital Latin text",
+      "range": "I–XXI",
+      "chapters": 21,
+      "total_chapters": 44,
+      "paragraphs": 154,
+      "translation_refinements": 47,
+      "additional_note_groups": 19,
+      "scope": "Selected digital editorial pass; numbering markers preserved during writes; complete saved-file recount pending.",
+      "notes": "notes/De_praescriptione_haereticorum_editorial_2026-12-05.md",
+      "printed_apparatus_pending": true,
+      "independent_review_pending": true,
+      "next": "XXII–XLIV",
+      "date": "2026-12-05"
+    }
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
