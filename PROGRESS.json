@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Ad nationes I.14–20 and II.10–17: 15 chapters, 206 paragraphs remaining in repeat digital collation",
+  "next_action": "De idololatria I–XXIV: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 2,
-    "digital_latin_collated_paragraphs": 549,
-    "digital_latin_collated_chapters": 55,
+    "digital_latin_collated_works": 3,
+    "digital_latin_collated_paragraphs": 1106,
+    "digital_latin_collated_chapters": 92,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -141,39 +141,34 @@
         "date": "2026-12-05",
         "printed_apparatus_pending": true,
         "independent_review_pending": true
+      },
+      {
+        "work": "Ad nationes",
+        "source": "Borleffs CCSL 1 (1954), Tertullian Project digital transcription",
+        "chapters": 37,
+        "paragraphs": 557,
+        "translation_refinements": 269,
+        "additional_note_groups": 53,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "repeat editorial pass across recorded checkpoints; no claim of complete critical apparatus or independent verification",
+        "latest_batch": {
+          "ranges": [
+            "I.14–20",
+            "II.10–17"
+          ],
+          "chapters": 15,
+          "paragraphs": 206,
+          "translation_refinements": 95,
+          "additional_note_groups": 15
+        }
       }
     ],
-    "next": "Ad nationes I.14–20 and II.10–17: 15 chapters, 206 paragraphs remaining in repeat digital collation",
-    "in_progress": {
-      "work": "Ad nationes",
-      "source": "J. W. Ph. Borleffs, CCSL 1 (1954), Tertullian Project digital Latin",
-      "reviewed_ranges": [
-        "I.1–13",
-        "II.1–9"
-      ],
-      "reviewed_chapters": 22,
-      "total_chapters": 37,
-      "reviewed_paragraphs": 351,
-      "total_paragraphs": 557,
-      "translation_refinements": 174,
-      "additional_note_groups": 38,
-      "numbering_unchanged": true,
-      "printed_apparatus_pending": true,
-      "independent_review_pending": true,
-      "date": "2026-12-05",
-      "latest_batch": {
-        "ranges": [
-          "I.10–13",
-          "II.7–9"
-        ],
-        "chapters": 7,
-        "paragraphs": 136,
-        "translation_refinements": 63,
-        "additional_note_groups": 15,
-        "date": "2026-12-05",
-        "source_verified": "Direct access to both Tertullian Project digital Latin books; printed critical apparatus pending"
-      }
-    }
+    "next": "De idololatria I–XXIV: repeat digital Latin editorial pass",
+    "in_progress": null
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
