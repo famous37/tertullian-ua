@@ -1,26 +1,26 @@
 {
   "total_works": 27,
-  "reported_completed_works": 12,
+  "reported_completed_works": 13,
   "verified_imported_works": null,
   "import_status": "Archive contains eight reported completed translations; GitHub root progress and De carne Christi I–XIX previously checked, XX–XXV and De praescriptione I–II saved separately; other imported GitHub works not individually checked",
   "current_work": "Adversus Hermogenem",
-  "completed_chapters": 30,
+  "completed_chapters": 45,
   "total_chapters": 45,
-  "next_chapter": 31,
-  "new_fragment": "translations/uk/13_Adversus_Hermogenem_XXI-XXX_UA.txt",
-  "reported_total_chapters": 372,
-  "reported_total_paragraphs": 3058,
-  "last_completed_work": "Adversus Valentinianos",
-  "last_completed_work_chapters": 39,
-  "current_work_status": "direct_latin_translation_in_progress",
-  "next_action": "Adversus Hermogenem XXXI",
+  "next_chapter": null,
+  "new_fragment": "translations/uk/13_Adversus_Hermogenem_XXXI-XLV_UA.txt",
+  "reported_total_chapters": 387,
+  "reported_total_paragraphs": 3111,
+  "last_completed_work": "Adversus Hermogenem",
+  "last_completed_work_chapters": 45,
+  "current_work_status": "draft_complete_selected_latin_collation_done",
+  "next_action": "Adversus Marcionem, liber I, caput I",
   "pending_latin_collation": [
-    "Adversus Hermogenem I–XXX: printed apparatus and independent review"
+    "Adversus Hermogenem I–XLV: printed apparatus and independent review"
   ],
   "intermediary_draft_paragraphs": 0,
-  "latest_direct_latin_translation": "Adversus Hermogenem XXI–XXX (CSEL 47, pp. 149–159; Waszink comparison)",
-  "latest_batch_paragraphs": 31,
-  "latest_collation": "Adversus Hermogenem XXI–XXX: selected variants compared against Waszink; printed apparatus pending",
-  "next_work": "Adversus Hermogenem",
-  "current_work_translated_paragraphs": 111
+  "latest_direct_latin_translation": "Adversus Hermogenem XXXI–XLV (CSEL 47, pp. 159–177; Waszink comparison)",
+  "latest_batch_paragraphs": 53,
+  "latest_collation": "Adversus Hermogenem XXXI–XLV: selected variants compared; printed apparatus pending",
+  "next_work": "Adversus Marcionem",
+  "current_work_translated_paragraphs": 164
 }
