@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Hermogenem: repeat digital Latin editorial pass",
+  "next_action": "Adversus Marcionem I: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 12,
-    "digital_latin_collated_paragraphs": 2978,
-    "digital_latin_collated_chapters": 342,
+    "digital_latin_collated_works": 13,
+    "digital_latin_collated_paragraphs": 3142,
+    "digital_latin_collated_chapters": 387,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -332,9 +332,24 @@
           "paragraphs": 40,
           "text_replacements_including_notes": 42
         }
+      },
+      {
+        "work": "Adversus Hermogenem",
+        "source": "J. H. Waszink (1956), Tertullian Project digital transcription (2003)",
+        "chapters": 45,
+        "paragraphs": 164,
+        "text_replacements_including_polish": 55,
+        "additional_note_groups": 20,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "Selected digital editorial review of four canonical files; all 45 chapter headings and 164 paragraph markers checked after saving, not exhaustive line-by-line collation.",
+        "notes": "notes/Adversus_Hermogenem_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Hermogenem: repeat digital Latin editorial pass",
+    "next": "Adversus Marcionem I: repeat digital Latin editorial pass",
     "in_progress": null
   },
   "outside_original_archive": [
