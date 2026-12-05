@@ -58,3 +58,10 @@
 - 30 targeted text refinements and 16 groups of textual, biblical and historical notes.
 - Structural validation: 50 chapters, 509 main paragraph markers, nine Fuldense markers; no numbering discontinuities.
 - Cumulative editorial pass: I–XXX (333 main paragraphs), Fuldense (9). Printed critical apparatus and independent review pending. Next: XXXI–L.
+
+## 2026-12-05 — Apologeticum XXXI–L and completion of digital editorial pass
+
+- Reviewed final 20 chapters (176 paragraphs); 43 targeted translation refinements plus a subsequent polish and 20 groups of notes.
+- Complete structural validation: 50 chapters, 509 main-text paragraphs and nine Fuldense paragraphs, with no numbering discontinuities.
+- Cumulative corpus digital editorial review: Ad Scapulam and Apologeticum, 55 chapters and 549 paragraphs including Fuldense.
+- Printed critical apparatus and independent philological review remain pending. Next: Ad nationes I–II.
