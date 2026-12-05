@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Verify Apologeticum and imported works against digital Latin; reconcile marker counts; then printed apparatus and biblical index",
+  "next_action": "Apologeticum XI–L and Fragmentum Fuldense; then remaining imported works and critical apparatus",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -116,8 +116,8 @@
   },
   "editorial_review": {
     "digital_latin_collated_works": 1,
-    "digital_latin_collated_paragraphs": 31,
-    "digital_latin_collated_chapters": 5,
+    "digital_latin_collated_paragraphs": 158,
+    "digital_latin_collated_chapters": 15,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -129,7 +129,26 @@
         "independent_review_pending": true
       }
     ],
-    "next": "Verify Apologeticum and imported works against digital Latin; reconcile marker counts; then printed apparatus and biblical index"
+    "next": "Apologeticum XI–L and Fragmentum Fuldense; then remaining imported works and critical apparatus",
+    "in_progress": {
+      "work": "Apologeticum",
+      "source": "Oehler–Glover, digital Latin transcription; printed apparatus pending",
+      "reviewed_chapters": 10,
+      "total_chapters": 50,
+      "reviewed_paragraphs": 127,
+      "total_main_paragraphs": 509,
+      "additional_fuldense_paragraphs": 9,
+      "fuldense_collation_pending": true,
+      "structural_check": {
+        "chapters": 50,
+        "main_paragraphs": 509,
+        "fuldense_paragraphs": 9,
+        "numbering_errors": 0
+      },
+      "translation_refinements": 25,
+      "date": "2026-12-05",
+      "next_chapter": "XI"
+    }
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
