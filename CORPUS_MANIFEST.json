@@ -628,19 +628,19 @@
           "path": "translations/uk/14_Adversus_Marcionem_Book_I_I-XII_UA.txt",
           "first": 1,
           "last": 12,
-          "bytes": 53086
+          "bytes": 53400
         },
         {
           "path": "translations/uk/14_Adversus_Marcionem_Book_I_XIII-XXI_UA.txt",
           "first": 13,
           "last": 21,
-          "bytes": 38523
+          "bytes": 38566
         },
         {
           "path": "translations/uk/14_Adversus_Marcionem_Book_I_XXII-XXIX_UA.txt",
           "first": 22,
           "last": 29,
-          "bytes": 49481
+          "bytes": 49555
         }
       ],
       "alternate_aggregate_files": [
