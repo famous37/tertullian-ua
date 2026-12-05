@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Valentinianos: repeat digital Latin editorial pass",
+  "next_action": "Adversus Hermogenem: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 11,
-    "digital_latin_collated_paragraphs": 2854,
-    "digital_latin_collated_chapters": 303,
+    "digital_latin_collated_works": 12,
+    "digital_latin_collated_paragraphs": 2978,
+    "digital_latin_collated_chapters": 342,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -311,9 +311,30 @@
         "independent_review_pending": true,
         "scope": "Selected digital editorial pass across all chapters; six files structurally rechecked; II.7 unresolved.",
         "notes": "notes/De_testimonio_animae_editorial_2026-12-05.md"
+      },
+      {
+        "work": "Adversus Valentinianos",
+        "source": "Kroymann CSEL 47 (1906) baseline; Latin Library and selected Riley (1971) critical readings",
+        "chapters": 39,
+        "paragraphs": 124,
+        "text_replacements_including_notes": 127,
+        "additional_note_groups": 18,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "Selected editorial pass across all 39 chapters; seven canonical files structurally rechecked; CSEL baseline preserved in disputed passages, selected Riley variants documented.",
+        "notes": "notes/Adversus_Valentinianos_editorial_2026-12-05.md",
+        "latest_batch": {
+          "range": "XXIV–XXXIX",
+          "chapters": 16,
+          "paragraphs": 40,
+          "text_replacements_including_notes": 42
+        }
       }
     ],
-    "next": "Adversus Valentinianos: repeat digital Latin editorial pass",
+    "next": "Adversus Hermogenem: repeat digital Latin editorial pass",
     "in_progress": null
   },
   "outside_original_archive": [
