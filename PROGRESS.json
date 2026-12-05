@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "De carne Christi: repeat digital Latin editorial pass",
+  "next_action": "De praescriptione haereticorum: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 8,
-    "digital_latin_collated_paragraphs": 2290,
-    "digital_latin_collated_chapters": 228,
+    "digital_latin_collated_works": 9,
+    "digital_latin_collated_paragraphs": 2457,
+    "digital_latin_collated_chapters": 253,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -259,9 +259,24 @@
         "independent_review_pending": true,
         "scope": "Selected digital editorial pass across all 20 chapters; not exhaustive independent critical collation.",
         "notes": "notes/De_baptismo_editorial_2026-12-05.md"
+      },
+      {
+        "work": "De carne Christi",
+        "source": "Ernest Evans, SPCK 1956, digital Latin and apparatus; Latin Library transcription; paragraph numbers from Mahé SC 216",
+        "chapters": 25,
+        "paragraphs": 167,
+        "translation_refinements": 88,
+        "additional_note_groups": 40,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "Selected digital editorial pass across all chapters, not exhaustive independent critical collation; all seven canonical text files structurally checked.",
+        "notes": "notes/De_carne_Christi_editorial_2026-12-05.md"
       }
     ],
-    "next": "De carne Christi: repeat digital Latin editorial pass",
+    "next": "De praescriptione haereticorum: repeat digital Latin editorial pass",
     "in_progress": null
   },
   "outside_original_archive": [
