@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Marcionem II remaining comparison and III.8–12",
+  "next_action": "Adversus Marcionem IV.1–6; remaining sequential Latin collation II–III",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem II remaining comparison and III.8–12",
+    "next": "Adversus Marcionem IV.1–6; remaining sequential Latin collation II–III",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -382,17 +382,20 @@
     },
     "marcion_books_editorially_reviewed": 1,
     "additional_in_progress": {
-      "work": "Adversus Marcionem III.1–7",
-      "source": "Evans 1972, selected digital Latin readings",
-      "canonical_files_checked": 1,
-      "chapter_headings_checked": 7,
-      "paragraph_markers_checked": 37,
-      "text_replacements": 25,
+      "work": "Adversus Marcionem III.1–24",
+      "source": "Evans 1972, selected digital Latin readings and English comparison",
+      "canonical_files_checked": 5,
+      "chapter_headings_checked": 24,
+      "paragraph_markers_checked": 162,
+      "text_replacements": 58,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
-      "notes": "notes/Adversus_Marcionem_III_I-VII_editorial_2026-12-05.md",
-      "next": "III.8–12",
-      "scope": "Targeted corrections; not counted as completed editorial block"
+      "notes": [
+        "notes/Adversus_Marcionem_III_I-VII_editorial_2026-12-05.md",
+        "notes/Adversus_Marcionem_III_VIII-XXIV_editorial_2026-12-05.md"
+      ],
+      "next": "IV.1–6 and remaining sequential verification II–III",
+      "scope": "Selected corrections across all five canonical files; not counted as completed editorial block or full collation."
     }
   },
   "outside_original_archive": [
