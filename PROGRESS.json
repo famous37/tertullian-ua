@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "De testimonio animae: repeat digital Latin editorial pass",
+  "next_action": "Adversus Valentinianos: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 10,
-    "digital_latin_collated_paragraphs": 2813,
-    "digital_latin_collated_chapters": 297,
+    "digital_latin_collated_works": 11,
+    "digital_latin_collated_paragraphs": 2854,
+    "digital_latin_collated_chapters": 303,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -296,9 +296,24 @@
           "translation_refinements": 79,
           "additional_note_groups": 34
         }
+      },
+      {
+        "work": "De testimonio animae",
+        "source": "Reifferscheid–Wissowa CSEL 20 (1890), digital transcription; Willems CCSL 1 paragraph numbering",
+        "chapters": 6,
+        "paragraphs": 41,
+        "translation_refinements": 50,
+        "additional_note_groups": 15,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "Selected digital editorial pass across all chapters; six files structurally rechecked; II.7 unresolved.",
+        "notes": "notes/De_testimonio_animae_editorial_2026-12-05.md"
       }
     ],
-    "next": "De testimonio animae: repeat digital Latin editorial pass",
+    "next": "Adversus Valentinianos: repeat digital Latin editorial pass",
     "in_progress": null
   },
   "outside_original_archive": [
