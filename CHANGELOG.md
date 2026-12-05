@@ -44,3 +44,10 @@
 - 127 paragraphs in ten chapters compared with digital Oehler–Glover Latin; 25 translation refinements and explanatory/biblical notes added.
 - All 50 chapter markers, 509 main-text paragraphs, and nine Fuldense paragraph markers verified for sequence; notes excluded from count.
 - Printed apparatus, independent review, chapters XI–L and Fuldense Latin collation remain pending.
+
+## 2026-12-05 — Apologeticum XI–XX and Fragmentum Fuldense
+
+- Compared 91 main-text paragraphs and nine Fuldense paragraphs against digital Oehler–Glover and Becker texts.
+- 22 targeted translation refinements and 16 groups of textual, historical, and biblical notes; recorded variants XII.6, XVI.14 and F2/F9 without claiming printed-apparatus verification.
+- Structure retained: 50 chapters, 509 main paragraphs, nine Fuldense paragraphs; no numbering discontinuities.
+- Cumulative Apologeticum review: I–XX, 218 main paragraphs plus nine Fuldense paragraphs. Next: XXI–L.
