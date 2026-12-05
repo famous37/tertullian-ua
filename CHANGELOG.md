@@ -51,3 +51,10 @@
 - 22 targeted translation refinements and 16 groups of textual, historical, and biblical notes; recorded variants XII.6, XVI.14 and F2/F9 without claiming printed-apparatus verification.
 - Structure retained: 50 chapters, 509 main paragraphs, nine Fuldense paragraphs; no numbering discontinuities.
 - Cumulative Apologeticum review: I–XX, 218 main paragraphs plus nine Fuldense paragraphs. Next: XXI–L.
+
+## 2026-12-05 — Apologeticum XXI–XXX
+
+- Reviewed 115 main-text paragraphs against the digital Oehler–Glover Latin, including Christological terminology, Roman religious and legal vocabulary.
+- 30 targeted text refinements and 16 groups of textual, biblical and historical notes.
+- Structural validation: 50 chapters, 509 main paragraph markers, nine Fuldense markers; no numbering discontinuities.
+- Cumulative editorial pass: I–XXX (333 main paragraphs), Fuldense (9). Printed critical apparatus and independent review pending. Next: XXXI–L.
