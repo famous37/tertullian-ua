@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Ad nationes I–II: 37 chapters, 557 reported paragraphs; check Borleffs Latin and lacunae",
+  "next_action": "Ad nationes I.7–20 and II.4–17: 28 chapters, 444 paragraphs remaining in repeat digital collation",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -143,8 +143,25 @@
         "independent_review_pending": true
       }
     ],
-    "next": "Ad nationes I–II: 37 chapters, 557 reported paragraphs; check Borleffs Latin and lacunae",
-    "in_progress": null
+    "next": "Ad nationes I.7–20 and II.4–17: 28 chapters, 444 paragraphs remaining in repeat digital collation",
+    "in_progress": {
+      "work": "Ad nationes",
+      "source": "J. W. Ph. Borleffs, CCSL 1 (1954), Tertullian Project digital Latin",
+      "reviewed_ranges": [
+        "I.1–6",
+        "II.1–3"
+      ],
+      "reviewed_chapters": 9,
+      "total_chapters": 37,
+      "reviewed_paragraphs": 113,
+      "total_paragraphs": 557,
+      "translation_refinements": 46,
+      "additional_note_groups": 11,
+      "numbering_unchanged": true,
+      "printed_apparatus_pending": true,
+      "independent_review_pending": true,
+      "date": "2026-12-05"
+    }
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
