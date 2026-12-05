@@ -38,3 +38,9 @@
 - Manifest covers 796 declared chapters across 33 book units; no filename-range gaps or overlaps.
 - Ad Scapulam I–V (31 paragraphs): digital Dekkers Latin checked; translation and notes revised.
 - README, progress registry, historical status file and browser tracker updated; critical apparatus and independent review pending.
+
+## 2026-12-05 — Apologeticum I–X editorial pass
+
+- 127 paragraphs in ten chapters compared with digital Oehler–Glover Latin; 25 translation refinements and explanatory/biblical notes added.
+- All 50 chapter markers, 509 main-text paragraphs, and nine Fuldense paragraph markers verified for sequence; notes excluded from count.
+- Printed apparatus, independent review, chapters XI–L and Fuldense Latin collation remain pending.
