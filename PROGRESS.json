@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Apologeticum XXXI–L; then remaining imported works and printed critical apparatus",
+  "next_action": "Ad nationes I–II: 37 chapters, 557 reported paragraphs; check Borleffs Latin and lacunae",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 1,
-    "digital_latin_collated_paragraphs": 373,
-    "digital_latin_collated_chapters": 35,
+    "digital_latin_collated_works": 2,
+    "digital_latin_collated_paragraphs": 549,
+    "digital_latin_collated_chapters": 55,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -127,30 +127,24 @@
         "date": "2026-12-05",
         "printed_apparatus_pending": true,
         "independent_review_pending": true
-      }
-    ],
-    "next": "Apologeticum XXXI–L; then remaining imported works and printed critical apparatus",
-    "in_progress": {
-      "work": "Apologeticum",
-      "source": "Oehler–Glover digital Latin; Becker comparison for XI–XX and Fuldense; printed apparatus pending",
-      "reviewed_chapters": 30,
-      "total_chapters": 50,
-      "reviewed_paragraphs": 333,
-      "total_main_paragraphs": 509,
-      "additional_fuldense_paragraphs": 9,
-      "fuldense_collation_pending": false,
-      "structural_check": {
+      },
+      {
+        "work": "Apologeticum",
+        "source": "Oehler–Glover digital Latin; selected Becker variant comparison",
         "chapters": 50,
+        "paragraphs": 518,
         "main_paragraphs": 509,
         "fuldense_paragraphs": 9,
-        "numbering_errors": 0
-      },
-      "translation_refinements": 77,
-      "date": "2026-12-05",
-      "next_chapter": "XXXI",
-      "reviewed_fuldense_paragraphs": 9,
-      "additional_note_groups": 32
-    }
+        "translation_refinements": 120,
+        "additional_note_groups": 52,
+        "numbering_errors": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true
+      }
+    ],
+    "next": "Ad nationes I–II: 37 chapters, 557 reported paragraphs; check Borleffs Latin and lacunae",
+    "in_progress": null
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
