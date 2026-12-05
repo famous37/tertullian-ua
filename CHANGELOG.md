@@ -139,3 +139,5 @@
 - Completed the selected digital editorial pass, using Refoulé (SC 46, 1957) digital Latin. Final block: 23 chapters, 202 paragraphs, 79 recorded replacements (including four follow-up refinements), 34 new groups of notes. Clarified Apelles's account at XXXIV.4, documented chronological uncertainty at XXX.2 and the lacuna at XLIV.15.
 - Re-read all 43 canonical files: 44 chapter headings, 356 sequential nonempty paragraph markers; no numbering errors. Subsequent four stylistic changes preserved all markers. Total 126 replacements and 53 note groups across both blocks.
 - Corpus: 10 works, 297 chapters, 2,813 paragraphs in completed selected editorial blocks. Next De testimonio animae. Printed apparatus and independent review remain pending.
+
+2026-12-05: De testimonio animae I–VI — повторний цифровий редакційний прохід за CSEL 20, 41 параграф, 50 замін основного тексту, 15 груп редакційних приміток; шість файлів повторно перевірено за нумерацією. II.7 — непевне читання. Загалом 11 творів, 303 розділи, 2854 параграфи. Наступний — Adversus Valentinianos.
