@@ -98,3 +98,10 @@
 - Preserved authorial scriptural variants and marked problematic readings in IX.12, X.6, XI.8 and XV.6; explained the reference to Thessalonians with Philippians quotations in XIII.9.
 - Verified 15 chapter headings and all 149 sequential nonempty paragraphs after saving. Recorded editorial pass complete: 111 replacements/refinements, 36 note groups.
 - Corpus recorded digital review: 6 distinct works, 145 chapters, 1,577 paragraphs. Next: De resurrectione carnis (I–LXIII). Printed apparatus and independent review remain pending.
+
+## 2026-12-05 — De resurrectione carnis I–XXII, partial digital editorial pass
+
+- Reviewed selected readings in 22 chapters containing 190 paragraphs against Evans 1960 digital Latin and the continuous transcription; 57 recorded replacements including four follow-up refinements, 32 philological and biblical note groups.
+- Clarified incarnational language, the participation of flesh in salvation and judgment, the author's anthropology, biblical allusions and Latin wordplay. Corrected XI.8 and XI.1; retained the author's distinctive theological positions and ancient analogies.
+- Whole-file chapter and paragraph marker sequence unchanged (63 chapters, 626 paragraphs). Scope is selected editorial collation, not exhaustive independent verification; completed-work totals unchanged.
+- Next: XXIII–LXIII. Printed apparatus and independent review remain pending.
