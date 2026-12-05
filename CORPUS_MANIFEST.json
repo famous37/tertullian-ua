@@ -593,25 +593,25 @@
           "path": "translations/uk/13_Adversus_Hermogenem_I-X_UA.txt",
           "first": 1,
           "last": 10,
-          "bytes": 33494
+          "bytes": 33641
         },
         {
           "path": "translations/uk/13_Adversus_Hermogenem_XI-XX_UA.txt",
           "first": 11,
           "last": 20,
-          "bytes": 34571
+          "bytes": 34570
         },
         {
           "path": "translations/uk/13_Adversus_Hermogenem_XXI-XXX_UA.txt",
           "first": 21,
           "last": 30,
-          "bytes": 30681
+          "bytes": 30833
         },
         {
           "path": "translations/uk/13_Adversus_Hermogenem_XXXI-XLV_UA.txt",
           "first": 31,
           "last": 45,
-          "bytes": 44415
+          "bytes": 44553
         }
       ],
       "alternate_aggregate_files": [],
