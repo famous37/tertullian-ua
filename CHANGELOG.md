@@ -105,3 +105,9 @@
 - Clarified incarnational language, the participation of flesh in salvation and judgment, the author's anthropology, biblical allusions and Latin wordplay. Corrected XI.8 and XI.1; retained the author's distinctive theological positions and ancient analogies.
 - Whole-file chapter and paragraph marker sequence unchanged (63 chapters, 626 paragraphs). Scope is selected editorial collation, not exhaustive independent verification; completed-work totals unchanged.
 - Next: XXIII–LXIII. Printed apparatus and independent review remain pending.
+
+## 2026-12-05 — De resurrectione carnis XXIII–XLIII
+
+- Selected digital Latin review extended to 21 chapters containing 215 paragraphs; 71 recorded replacements including six follow-up refinements, 28 added note groups.
+- Recorded authorial biblical variants in XXIII.9, XXIV.8, XXVII.1–3, XXVIII.5, XXIX.9, XXXII.1 and XLII.1; preserved Evans reading and documented alternatives in XXXIII.8.
+- Cumulative checkpoint I–XLIII: 43 chapters, 405 paragraphs, 128 recorded replacements and 60 note groups. Completed-work totals unchanged. Next XLIV–LXIII (221 paragraphs); printed apparatus and independent review pending.
