@@ -65,3 +65,10 @@
 - Complete structural validation: 50 chapters, 509 main-text paragraphs and nine Fuldense paragraphs, with no numbering discontinuities.
 - Cumulative corpus digital editorial review: Ad Scapulam and Apologeticum, 55 chapters and 549 paragraphs including Fuldense.
 - Printed critical apparatus and independent philological review remain pending. Next: Ad nationes I–II.
+
+## 2026-12-05 — De idololatria I–XXIV editorial pass
+
+- 24 chapters, 131 sequential paragraphs; 56 recorded replacements across two commits; 17 groups of separate editorial notes.
+- Digital Reifferscheid-based Latin and selected apparatus checked; XIV.5 lacuna preserved, XVIII.8 corrected.
+- X.2–3 and XXIII.1, 5 remain flagged for printed Waszink–van Winden collation and independent review.
+- Corpus digital review: 4 distinct works, 116 chapters, 1,237 recorded paragraphs. Next: Adversus Iudaeos I–XIV.
