@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "De idololatria I–XXIV: repeat digital Latin editorial pass",
+  "next_action": "Adversus Iudaeos: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 3,
-    "digital_latin_collated_paragraphs": 1106,
-    "digital_latin_collated_chapters": 92,
+    "digital_latin_collated_works": 4,
+    "digital_latin_collated_paragraphs": 1237,
+    "digital_latin_collated_chapters": 116,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -165,9 +165,24 @@
           "translation_refinements": 95,
           "additional_note_groups": 15
         }
+      },
+      {
+        "work": "De idololatria",
+        "source": "Reifferscheid CSEL 20 (1890), Tertullian Project digital text and selected apparatus",
+        "chapters": 24,
+        "paragraphs": 131,
+        "translation_refinements": 56,
+        "additional_note_groups": 17,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "notes": "notes/De_idololatria_editorial_2026-12-05.md",
+        "scope": "digital editorial pass; unresolved X.2–3 and XXIII.1, 5 flagged"
       }
     ],
-    "next": "De idololatria I–XXIV: repeat digital Latin editorial pass",
+    "next": "Adversus Iudaeos: repeat digital Latin editorial pass",
     "in_progress": null
   },
   "outside_original_archive": [
