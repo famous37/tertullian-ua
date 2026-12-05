@@ -117,3 +117,8 @@
 - Extended selected digital Latin editorial review to the final 20 chapters (221 paragraphs), recording 57 replacements/refinements and 32 note groups. Preserved ancient biblical variants, identified the probable gap in LII.13, and documented the distinctive anthropology and New Prophecy language.
 - Verified the saved complete text: 63 chapter headings and 626 sequential nonempty paragraph markers. The recorded digital editorial pass now covers all chapters: 185 replacements/refinements, 92 groups of notes.
 - Corpus register: 7 distinct works, 208 chapters, 2,203 paragraphs in completed editorial blocks. Next De baptismo I–XX. Coverage denotes selected digital editorial review, not exhaustive critical collation or independent philological verification.
+
+## 2026-12-05 — De baptismo I–XX
+
+- Selected digital editorial pass against Ernest Evans 1964, covering 20 chapters containing 87 paragraphs; 62 recorded refinements, 33 note groups. Documented the Trecensis manuscript's ending at XVIII.2, biblical quotation variants, editorial conjectures and early baptismal practice.
+- Verified the saved file: 20 chapter headings and 87 sequential nonempty numbered paragraphs. Corpus: 8 distinct works, 228 chapters, 2,290 paragraphs in completed editorial blocks. Next De carne Christi I–XXV. Printed apparatus and independent review pending.
