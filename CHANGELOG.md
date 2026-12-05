@@ -141,3 +141,5 @@
 - Corpus: 10 works, 297 chapters, 2,813 paragraphs in completed selected editorial blocks. Next De testimonio animae. Printed apparatus and independent review remain pending.
 
 2026-12-05: De testimonio animae I–VI — повторний цифровий редакційний прохід за CSEL 20, 41 параграф, 50 замін основного тексту, 15 груп редакційних приміток; шість файлів повторно перевірено за нумерацією. II.7 — непевне читання. Загалом 11 творів, 303 розділи, 2854 параграфи. Наступний — Adversus Valentinianos.
+
+2026-12-05: Adversus Valentinianos I–XXXIX — вибіркова повторна цифрова редакція за CSEL 47 із порівнянням The Latin Library і критичного тексту Riley (1971). 39 розділів, 124 параграфи, 127 текстових замін включно з примітками, 18 груп наукових пояснень. Сім файлів повторно перевірено за нумерацією. Загалом 12 творів, 342 розділи, 2978 параграфів. Наступний — Adversus Hermogenem.
