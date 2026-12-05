@@ -493,37 +493,37 @@
           "path": "translations/uk/11_De_testimonio_animae_I_UA.txt",
           "first": 1,
           "last": 1,
-          "bytes": 7619
+          "bytes": 7758
         },
         {
           "path": "translations/uk/11_De_testimonio_animae_II_UA.txt",
           "first": 2,
           "last": 2,
-          "bytes": 6850
+          "bytes": 6976
         },
         {
           "path": "translations/uk/11_De_testimonio_animae_III_UA.txt",
           "first": 3,
           "last": 3,
-          "bytes": 2511
+          "bytes": 2581
         },
         {
           "path": "translations/uk/11_De_testimonio_animae_IV_UA.txt",
           "first": 4,
           "last": 4,
-          "bytes": 8888
+          "bytes": 8957
         },
         {
           "path": "translations/uk/11_De_testimonio_animae_V_UA.txt",
           "first": 5,
           "last": 5,
-          "bytes": 6984
+          "bytes": 7015
         },
         {
           "path": "translations/uk/11_De_testimonio_animae_VI_UA.txt",
           "first": 6,
           "last": 6,
-          "bytes": 4880
+          "bytes": 4964
         }
       ],
       "alternate_aggregate_files": [],
