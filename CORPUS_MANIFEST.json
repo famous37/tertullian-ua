@@ -1,0 +1,1368 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-05",
+  "scope": "Repository tree and declared filename chapter spans; not a full textual collation. Single whole-book files 02, 25, 26 assigned expected ranges by catalog; 02 and 25 headings separately checked. Aggregated Marcion I–IV excluded from canonical ingestion until equivalence verified.",
+  "archive_positions": 27,
+  "distinct_works": 26,
+  "book_units": 33,
+  "translation_txt_files": 168,
+  "canonical_files": 164,
+  "expected_chapters": 796,
+  "units": [
+    {
+      "title": "Apologeticum",
+      "archive_position": 1,
+      "expected_chapters": 50,
+      "files": [
+        {
+          "path": "01_Apologeticum_I-L_UA.txt",
+          "first": 1,
+          "last": 50,
+          "bytes": 334590
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Ad Scapulam",
+      "archive_position": 2,
+      "expected_chapters": 5,
+      "files": [
+        {
+          "path": "02_Ad_Scapulam_UA.txt",
+          "first": 1,
+          "last": 5,
+          "bytes": 21272
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Ad nationes I",
+      "archive_position": 3,
+      "expected_chapters": 20,
+      "files": [
+        {
+          "path": "03_Ad_nationes_I_I-XX_UA.txt",
+          "first": 1,
+          "last": 20,
+          "bytes": 119523
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Ad nationes II",
+      "archive_position": 3,
+      "expected_chapters": 17,
+      "files": [
+        {
+          "path": "03_Ad_nationes_II_I-XVII_UA.txt",
+          "first": 1,
+          "last": 17,
+          "bytes": 106002
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De idololatria",
+      "archive_position": 4,
+      "expected_chapters": 24,
+      "files": [
+        {
+          "path": "04_De_idololatria_I-XXIV_UA.txt",
+          "first": 1,
+          "last": 24,
+          "bytes": 101783
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Iudaeos",
+      "archive_position": 5,
+      "expected_chapters": 14,
+      "files": [
+        {
+          "path": "05_Adversus_Iudaeos_I-XIV_UA.txt",
+          "first": 1,
+          "last": 14,
+          "bytes": 144818
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Scorpiace",
+      "archive_position": 6,
+      "expected_chapters": 15,
+      "files": [
+        {
+          "path": "06_Scorpiace_I-XV_UA.txt",
+          "first": 1,
+          "last": 15,
+          "bytes": 111930
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De resurrectione carnis",
+      "archive_position": 7,
+      "expected_chapters": 63,
+      "files": [
+        {
+          "path": "07_De_resurrectione_carnis_I-LXIII_UA.txt",
+          "first": 1,
+          "last": 63,
+          "bytes": 315540
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De baptismo",
+      "archive_position": 8,
+      "expected_chapters": 20,
+      "files": [
+        {
+          "path": "08_De_baptismo_I-XX_UA.txt",
+          "first": 1,
+          "last": 20,
+          "bytes": 61053
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De carne Christi",
+      "archive_position": 9,
+      "expected_chapters": 25,
+      "files": [
+        {
+          "path": "09_De_carne_Christi_I-XIX_UA.txt",
+          "first": 1,
+          "last": 19,
+          "bytes": 105426
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XX_UA.txt",
+          "first": 20,
+          "last": 20,
+          "bytes": 7173
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXI_UA.txt",
+          "first": 21,
+          "last": 21,
+          "bytes": 5525
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXII_UA.txt",
+          "first": 22,
+          "last": 22,
+          "bytes": 4912
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXIII_UA.txt",
+          "first": 23,
+          "last": 23,
+          "bytes": 5877
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXIV_UA.txt",
+          "first": 24,
+          "last": 24,
+          "bytes": 5223
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXV_UA.txt",
+          "first": 25,
+          "last": 25,
+          "bytes": 2032
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De praescriptione haereticorum",
+      "archive_position": 10,
+      "expected_chapters": 44,
+      "files": [
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_I-II_UA.txt",
+          "first": 1,
+          "last": 2,
+          "bytes": 5096
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_III_UA.txt",
+          "first": 3,
+          "last": 3,
+          "bytes": 5478
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_IV_UA.txt",
+          "first": 4,
+          "last": 4,
+          "bytes": 3194
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_V_UA.txt",
+          "first": 5,
+          "last": 5,
+          "bytes": 2891
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_VI_UA.txt",
+          "first": 6,
+          "last": 6,
+          "bytes": 3565
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_VII_UA.txt",
+          "first": 7,
+          "last": 7,
+          "bytes": 6123
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_VIII_UA.txt",
+          "first": 8,
+          "last": 8,
+          "bytes": 5833
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_IX_UA.txt",
+          "first": 9,
+          "last": 9,
+          "bytes": 2815
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_X_UA.txt",
+          "first": 10,
+          "last": 10,
+          "bytes": 3074
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XI_UA.txt",
+          "first": 11,
+          "last": 11,
+          "bytes": 3083
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XII_UA.txt",
+          "first": 12,
+          "last": 12,
+          "bytes": 2128
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XIII_UA.txt",
+          "first": 13,
+          "last": 13,
+          "bytes": 3336
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XIV_UA.txt",
+          "first": 14,
+          "last": 14,
+          "bytes": 5259
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XV_UA.txt",
+          "first": 15,
+          "last": 15,
+          "bytes": 1866
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XVI_UA.txt",
+          "first": 16,
+          "last": 16,
+          "bytes": 2437
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XVII_UA.txt",
+          "first": 17,
+          "last": 17,
+          "bytes": 2102
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XVIII_UA.txt",
+          "first": 18,
+          "last": 18,
+          "bytes": 1632
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XIX_UA.txt",
+          "first": 19,
+          "last": 19,
+          "bytes": 1804
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XX_UA.txt",
+          "first": 20,
+          "last": 20,
+          "bytes": 4233
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXI_UA.txt",
+          "first": 21,
+          "last": 21,
+          "bytes": 3443
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXII_UA.txt",
+          "first": 22,
+          "last": 22,
+          "bytes": 5576
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXIII_UA.txt",
+          "first": 23,
+          "last": 23,
+          "bytes": 4840
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXIV_UA.txt",
+          "first": 24,
+          "last": 24,
+          "bytes": 3265
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXV_UA.txt",
+          "first": 25,
+          "last": 25,
+          "bytes": 3827
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXVI_UA.txt",
+          "first": 26,
+          "last": 26,
+          "bytes": 4693
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXVII_UA.txt",
+          "first": 27,
+          "last": 27,
+          "bytes": 2741
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXVIII_UA.txt",
+          "first": 28,
+          "last": 28,
+          "bytes": 2483
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXIX_UA.txt",
+          "first": 29,
+          "last": 29,
+          "bytes": 2967
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXX_UA.txt",
+          "first": 30,
+          "last": 30,
+          "bytes": 7001
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXI_UA.txt",
+          "first": 31,
+          "last": 31,
+          "bytes": 1978
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXII_UA.txt",
+          "first": 32,
+          "last": 32,
+          "bytes": 5167
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXIII_UA.txt",
+          "first": 33,
+          "last": 33,
+          "bytes": 5112
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXIV_UA.txt",
+          "first": 34,
+          "last": 34,
+          "bytes": 4611
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXV_UA.txt",
+          "first": 35,
+          "last": 35,
+          "bytes": 2214
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXVI_UA.txt",
+          "first": 36,
+          "last": 36,
+          "bytes": 4466
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXVII_UA.txt",
+          "first": 37,
+          "last": 37,
+          "bytes": 3581
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXVIII_UA.txt",
+          "first": 38,
+          "last": 38,
+          "bytes": 4183
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXIX_UA.txt",
+          "first": 39,
+          "last": 39,
+          "bytes": 2990
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XL_UA.txt",
+          "first": 40,
+          "last": 40,
+          "bytes": 4863
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLI_UA.txt",
+          "first": 41,
+          "last": 41,
+          "bytes": 3803
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLII_UA.txt",
+          "first": 42,
+          "last": 42,
+          "bytes": 3604
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLIII_UA.txt",
+          "first": 43,
+          "last": 43,
+          "bytes": 2592
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLIV_UA.txt",
+          "first": 44,
+          "last": 44,
+          "bytes": 6482
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De testimonio animae",
+      "archive_position": 11,
+      "expected_chapters": 6,
+      "files": [
+        {
+          "path": "translations/uk/11_De_testimonio_animae_I_UA.txt",
+          "first": 1,
+          "last": 1,
+          "bytes": 7619
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_II_UA.txt",
+          "first": 2,
+          "last": 2,
+          "bytes": 6850
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_III_UA.txt",
+          "first": 3,
+          "last": 3,
+          "bytes": 2511
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_IV_UA.txt",
+          "first": 4,
+          "last": 4,
+          "bytes": 8888
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_V_UA.txt",
+          "first": 5,
+          "last": 5,
+          "bytes": 6984
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_VI_UA.txt",
+          "first": 6,
+          "last": 6,
+          "bytes": 4880
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Valentinianos",
+      "archive_position": 12,
+      "expected_chapters": 39,
+      "files": [
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_I_UA.txt",
+          "first": 1,
+          "last": 1,
+          "bytes": 4785
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_II_UA.txt",
+          "first": 2,
+          "last": 2,
+          "bytes": 3870
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_III-V_UA.txt",
+          "first": 3,
+          "last": 5,
+          "bytes": 10296
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_VI-VIII_UA.txt",
+          "first": 6,
+          "last": 8,
+          "bytes": 13727
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_IX-XIV_UA.txt",
+          "first": 9,
+          "last": 14,
+          "bytes": 21787
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_XV-XXIII_UA.txt",
+          "first": 15,
+          "last": 23,
+          "bytes": 21576
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_XXIV-XXXIX_UA.txt",
+          "first": 24,
+          "last": 39,
+          "bytes": 35276
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Hermogenem",
+      "archive_position": 13,
+      "expected_chapters": 45,
+      "files": [
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_I-X_UA.txt",
+          "first": 1,
+          "last": 10,
+          "bytes": 33494
+        },
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_XI-XX_UA.txt",
+          "first": 11,
+          "last": 20,
+          "bytes": 34571
+        },
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_XXI-XXX_UA.txt",
+          "first": 21,
+          "last": 30,
+          "bytes": 30681
+        },
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_XXXI-XLV_UA.txt",
+          "first": 31,
+          "last": 45,
+          "bytes": 44415
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Marcionem I",
+      "archive_position": 14,
+      "expected_chapters": 29,
+      "files": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_I_I-XII_UA.txt",
+          "first": 1,
+          "last": 12,
+          "bytes": 53086
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_I_XIII-XXI_UA.txt",
+          "first": 13,
+          "last": 21,
+          "bytes": 38523
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_I_XXII-XXIX_UA.txt",
+          "first": 22,
+          "last": 29,
+          "bytes": 49481
+        }
+      ],
+      "alternate_aggregate_files": [
+        "translations/uk/14_Adversus_Marcionem_Book_I_UA.txt"
+      ],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Marcionem II",
+      "archive_position": 14,
+      "expected_chapters": 29,
+      "files": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_I-VIII_UA.txt",
+          "first": 1,
+          "last": 8,
+          "bytes": 41873
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_IX-XVI_UA.txt",
+          "first": 9,
+          "last": 16,
+          "bytes": 41122
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_XVII-XXIV_UA.txt",
+          "first": 17,
+          "last": 24,
+          "bytes": 36644
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_XXV-XXIX_UA.txt",
+          "first": 25,
+          "last": 29,
+          "bytes": 24178
+        }
+      ],
+      "alternate_aggregate_files": [
+        "translations/uk/14_Adversus_Marcionem_Book_II_UA.txt"
+      ],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Marcionem III",
+      "archive_position": 14,
+      "expected_chapters": 24,
+      "files": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_I-VII_UA.txt",
+          "first": 1,
+          "last": 7,
+          "bytes": 37726
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_VIII-XII_UA.txt",
+          "first": 8,
+          "last": 12,
+          "bytes": 24947
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_XIII-XVI_UA.txt",
+          "first": 13,
+          "last": 16,
+          "bytes": 25723
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_XVII-XX_UA.txt",
+          "first": 17,
+          "last": 20,
+          "bytes": 25392
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_XXI-XXIV_UA.txt",
+          "first": 21,
+          "last": 24,
+          "bytes": 30050
+        }
+      ],
+      "alternate_aggregate_files": [
+        "translations/uk/14_Adversus_Marcionem_Book_III_UA.txt"
+      ],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Marcionem IV",
+      "archive_position": 14,
+      "expected_chapters": 43,
+      "files": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_I-VI_UA.txt",
+          "first": 1,
+          "last": 6,
+          "bytes": 35323
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_VII-VIII_UA.txt",
+          "first": 7,
+          "last": 8,
+          "bytes": 21972
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_IX-X_UA.txt",
+          "first": 9,
+          "last": 10,
+          "bytes": 28713
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XI-XII_UA.txt",
+          "first": 11,
+          "last": 12,
+          "bytes": 24876
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XIII-XIV_UA.txt",
+          "first": 13,
+          "last": 14,
+          "bytes": 19844
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XV-XVI_UA.txt",
+          "first": 15,
+          "last": 16,
+          "bytes": 30428
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XVII-XIX_UA.txt",
+          "first": 17,
+          "last": 19,
+          "bytes": 32712
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XX-XXI_UA.txt",
+          "first": 20,
+          "last": 21,
+          "bytes": 24777
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXII-XXIII_UA.txt",
+          "first": 22,
+          "last": 23,
+          "bytes": 24313
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXIV-XXV_UA.txt",
+          "first": 24,
+          "last": 25,
+          "bytes": 27809
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXVI-XXVIII_UA.txt",
+          "first": 26,
+          "last": 28,
+          "bytes": 34077
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXIX-XXXII_UA.txt",
+          "first": 29,
+          "last": 32,
+          "bytes": 32363
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXXIII-XXXIV_UA.txt",
+          "first": 33,
+          "last": 34,
+          "bytes": 26609
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXXV-XXXVI_UA.txt",
+          "first": 35,
+          "last": 36,
+          "bytes": 28585
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXXVII-XXXIX_UA.txt",
+          "first": 37,
+          "last": 39,
+          "bytes": 34136
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XL-XLIII_UA.txt",
+          "first": 40,
+          "last": 43,
+          "bytes": 28926
+        }
+      ],
+      "alternate_aggregate_files": [
+        "translations/uk/14_Adversus_Marcionem_Book_IV_UA.txt"
+      ],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Marcionem V",
+      "archive_position": 14,
+      "expected_chapters": 21,
+      "files": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_I-III_UA.txt",
+          "first": 1,
+          "last": 3,
+          "bytes": 34182
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_IV-V_UA.txt",
+          "first": 4,
+          "last": 5,
+          "bytes": 27040
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_VI-VII_UA.txt",
+          "first": 6,
+          "last": 7,
+          "bytes": 27271
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_VIII-X_UA.txt",
+          "first": 8,
+          "last": 10,
+          "bytes": 40070
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XI-XIII_UA.txt",
+          "first": 11,
+          "last": 13,
+          "bytes": 38640
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XIV-XVI_UA.txt",
+          "first": 14,
+          "last": 16,
+          "bytes": 29278
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XVII-XVIII_UA.txt",
+          "first": 17,
+          "last": 18,
+          "bytes": 30910
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XIX-XXI_UA.txt",
+          "first": 19,
+          "last": 21,
+          "bytes": 21811
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Adversus Praxean",
+      "archive_position": 15,
+      "expected_chapters": 31,
+      "files": [
+        {
+          "path": "translations/uk/15_Adversus_Praxean_I-VIII_UA.txt",
+          "first": 1,
+          "last": 8,
+          "bytes": 36787
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_IX-X_UA.txt",
+          "first": 9,
+          "last": 10,
+          "bytes": 10008
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XI-XIII_UA.txt",
+          "first": 11,
+          "last": 13,
+          "bytes": 21611
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XIV-XV_UA.txt",
+          "first": 14,
+          "last": 15,
+          "bytes": 16900
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XVI-XX_UA.txt",
+          "first": 16,
+          "last": 20,
+          "bytes": 22847
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XXI-XXII_UA.txt",
+          "first": 21,
+          "last": 22,
+          "bytes": 19901
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XXIII-XXVI_UA.txt",
+          "first": 23,
+          "last": 26,
+          "bytes": 24798
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XXVII-XXXI_UA.txt",
+          "first": 27,
+          "last": 31,
+          "bytes": 27678
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De corona",
+      "archive_position": 16,
+      "expected_chapters": 15,
+      "files": [
+        {
+          "path": "translations/uk/16_De_corona_militis_I-VI_UA.txt",
+          "first": 1,
+          "last": 6,
+          "bytes": 24592
+        },
+        {
+          "path": "translations/uk/16_De_corona_militis_VII-XI_UA.txt",
+          "first": 7,
+          "last": 11,
+          "bytes": 29601
+        },
+        {
+          "path": "translations/uk/16_De_corona_militis_XII-XV_UA.txt",
+          "first": 12,
+          "last": 15,
+          "bytes": 18986
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De anima",
+      "archive_position": 17,
+      "expected_chapters": 58,
+      "files": [
+        {
+          "path": "translations/uk/17_De_anima_I-IV_UA.txt",
+          "first": 1,
+          "last": 4,
+          "bytes": 19984
+        },
+        {
+          "path": "translations/uk/17_De_anima_V-IX_UA.txt",
+          "first": 5,
+          "last": 9,
+          "bytes": 28236
+        },
+        {
+          "path": "translations/uk/17_De_anima_X-XIV_UA.txt",
+          "first": 10,
+          "last": 14,
+          "bytes": 25935
+        },
+        {
+          "path": "translations/uk/17_De_anima_XV-XVII_UA.txt",
+          "first": 15,
+          "last": 17,
+          "bytes": 23111
+        },
+        {
+          "path": "translations/uk/17_De_anima_XVIII-XXIII_UA.txt",
+          "first": 18,
+          "last": 23,
+          "bytes": 36095
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXIV-XXVI_UA.txt",
+          "first": 24,
+          "last": 26,
+          "bytes": 26586
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXVII-XXXII_UA.txt",
+          "first": 27,
+          "last": 32,
+          "bytes": 37487
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXXIII-XXXVIII_UA.txt",
+          "first": 33,
+          "last": 38,
+          "bytes": 36943
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXXIX-XLI_UA.txt",
+          "first": 39,
+          "last": 41,
+          "bytes": 10139
+        },
+        {
+          "path": "translations/uk/17_De_anima_XLII-XLV_UA.txt",
+          "first": 42,
+          "last": 45,
+          "bytes": 19940
+        },
+        {
+          "path": "translations/uk/17_De_anima_XLVI-L_UA.txt",
+          "first": 46,
+          "last": 50,
+          "bytes": 23787
+        },
+        {
+          "path": "translations/uk/17_De_anima_LI-LV_UA.txt",
+          "first": 51,
+          "last": 55,
+          "bytes": 24293
+        },
+        {
+          "path": "translations/uk/17_De_anima_LVI-LVIII_UA.txt",
+          "first": 56,
+          "last": 58,
+          "bytes": 25875
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De cultu feminarum I",
+      "archive_position": 25,
+      "expected_chapters": 9,
+      "files": [
+        {
+          "path": "translations/uk/25_De_cultu_feminarum_Book_I_UA.txt",
+          "first": 1,
+          "last": 9,
+          "bytes": 25556
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De cultu feminarum II",
+      "archive_position": 18,
+      "expected_chapters": 13,
+      "files": [
+        {
+          "path": "translations/uk/18_De_cultu_feminarum_Book_II_I-VIII_UA.txt",
+          "first": 1,
+          "last": 8,
+          "bytes": 26322
+        },
+        {
+          "path": "translations/uk/18_De_cultu_feminarum_Book_II_IX-XIII_UA.txt",
+          "first": 9,
+          "last": 13,
+          "bytes": 20685
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De spectaculis",
+      "archive_position": 19,
+      "expected_chapters": 30,
+      "files": [
+        {
+          "path": "translations/uk/19_De_spectaculis_I-VIII_UA.txt",
+          "first": 1,
+          "last": 8,
+          "bytes": 30328
+        },
+        {
+          "path": "translations/uk/19_De_spectaculis_IX-XIX_UA.txt",
+          "first": 9,
+          "last": 19,
+          "bytes": 31897
+        },
+        {
+          "path": "translations/uk/19_De_spectaculis_XX-XXX_UA.txt",
+          "first": 20,
+          "last": 30,
+          "bytes": 27441
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De oratione",
+      "archive_position": 20,
+      "expected_chapters": 29,
+      "files": [
+        {
+          "path": "translations/uk/20_De_oratione_I-XIX_UA.txt",
+          "first": 1,
+          "last": 19,
+          "bytes": 35471
+        },
+        {
+          "path": "translations/uk/20_De_oratione_XX-XXIX_UA.txt",
+          "first": 20,
+          "last": 29,
+          "bytes": 25565
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De pallio",
+      "archive_position": 21,
+      "expected_chapters": 6,
+      "files": [
+        {
+          "path": "translations/uk/21_De_pallio_I-III_UA.txt",
+          "first": 1,
+          "last": 3,
+          "bytes": 23467
+        },
+        {
+          "path": "translations/uk/21_De_pallio_IV-VI_UA.txt",
+          "first": 4,
+          "last": 6,
+          "bytes": 27594
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De paenitentia",
+      "archive_position": 22,
+      "expected_chapters": 12,
+      "files": [
+        {
+          "path": "translations/uk/22_De_paenitentia_I-IV_UA.txt",
+          "first": 1,
+          "last": 4,
+          "bytes": 19899
+        },
+        {
+          "path": "translations/uk/22_De_paenitentia_V-VIII_UA.txt",
+          "first": 5,
+          "last": 8,
+          "bytes": 25637
+        },
+        {
+          "path": "translations/uk/22_De_paenitentia_IX-XII_UA.txt",
+          "first": 9,
+          "last": 12,
+          "bytes": 14756
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De patientia",
+      "archive_position": 23,
+      "expected_chapters": 16,
+      "files": [
+        {
+          "path": "translations/uk/23_De_patientia_I-IV_UA.txt",
+          "first": 1,
+          "last": 4,
+          "bytes": 13460
+        },
+        {
+          "path": "translations/uk/23_De_patientia_V-VII_UA.txt",
+          "first": 5,
+          "last": 7,
+          "bytes": 18364
+        },
+        {
+          "path": "translations/uk/23_De_patientia_VIII-XII_UA.txt",
+          "first": 8,
+          "last": 12,
+          "bytes": 19523
+        },
+        {
+          "path": "translations/uk/23_De_patientia_XIII-XVI_UA.txt",
+          "first": 13,
+          "last": 16,
+          "bytes": 13162
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De pudicitia",
+      "archive_position": 24,
+      "expected_chapters": 22,
+      "files": [
+        {
+          "path": "translations/uk/24_De_pudicitia_I-IV_UA.txt",
+          "first": 1,
+          "last": 4,
+          "bytes": 23655
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_V-VI_UA.txt",
+          "first": 5,
+          "last": 6,
+          "bytes": 16013
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_VII-VIII_UA.txt",
+          "first": 7,
+          "last": 8,
+          "bytes": 17667
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_IX-XII_UA.txt",
+          "first": 9,
+          "last": 12,
+          "bytes": 26672
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XIII-XIV_UA.txt",
+          "first": 13,
+          "last": 14,
+          "bytes": 24923
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XV-XVI_UA.txt",
+          "first": 15,
+          "last": 16,
+          "bytes": 17675
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XVII-XIX_UA.txt",
+          "first": 17,
+          "last": 19,
+          "bytes": 32103
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XX-XXII_UA.txt",
+          "first": 20,
+          "last": 22,
+          "bytes": 25925
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Ad uxorem I",
+      "archive_position": 26,
+      "expected_chapters": 8,
+      "files": [
+        {
+          "path": "translations/uk/26_Ad_uxorem_I_UA.txt",
+          "first": 1,
+          "last": 8,
+          "bytes": 28872
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Ad uxorem II",
+      "archive_position": 26,
+      "expected_chapters": 8,
+      "files": [
+        {
+          "path": "translations/uk/26_Ad_uxorem_II_UA.txt",
+          "first": 1,
+          "last": 8,
+          "bytes": 30031
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "Ad martyras",
+      "archive_position": 27,
+      "expected_chapters": 6,
+      "files": [
+        {
+          "path": "translations/uk/27_Ad_martyras_I-VI_UA.txt",
+          "first": 1,
+          "last": 6,
+          "bytes": 20004
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    }
+  ]
+}
