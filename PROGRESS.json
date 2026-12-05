@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Marcionem I: repeat digital Latin editorial pass",
+  "next_action": "Adversus Marcionem II: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -116,8 +116,8 @@
   },
   "editorial_review": {
     "digital_latin_collated_works": 13,
-    "digital_latin_collated_paragraphs": 3142,
-    "digital_latin_collated_chapters": 387,
+    "digital_latin_collated_paragraphs": 3311,
+    "digital_latin_collated_chapters": 416,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -347,10 +347,27 @@
         "independent_review_pending": true,
         "scope": "Selected digital editorial review of four canonical files; all 45 chapter headings and 164 paragraph markers checked after saving, not exhaustive line-by-line collation.",
         "notes": "notes/Adversus_Hermogenem_editorial_2026-12-05.md"
+      },
+      {
+        "work": "Adversus Marcionem I",
+        "unit_type": "book",
+        "parent_work": "Adversus Marcionem",
+        "source": "Ernest Evans, Oxford 1972; selected digital Latin passages",
+        "chapters": 29,
+        "paragraphs": 169,
+        "text_replacements": 38,
+        "additional_note_groups": 17,
+        "numbering_errors": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "Selected corrections to passages across three canonical files; all 169 numbered paragraphs structurally checked, not exhaustive line-by-line collation; aggregate file excluded and unchanged.",
+        "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem I: repeat digital Latin editorial pass",
-    "in_progress": null
+    "next": "Adversus Marcionem II: repeat digital Latin editorial pass",
+    "in_progress": null,
+    "marcion_books_editorially_reviewed": 1
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
