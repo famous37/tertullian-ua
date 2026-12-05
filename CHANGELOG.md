@@ -111,3 +111,9 @@
 - Selected digital Latin review extended to 21 chapters containing 215 paragraphs; 71 recorded replacements including six follow-up refinements, 28 added note groups.
 - Recorded authorial biblical variants in XXIII.9, XXIV.8, XXVII.1–3, XXVIII.5, XXIX.9, XXXII.1 and XLII.1; preserved Evans reading and documented alternatives in XXXIII.8.
 - Cumulative checkpoint I–XLIII: 43 chapters, 405 paragraphs, 128 recorded replacements and 60 note groups. Completed-work totals unchanged. Next XLIV–LXIII (221 paragraphs); printed apparatus and independent review pending.
+
+## 2026-12-05 — De resurrectione carnis XLIV–LXIII and completed editorial checkpoint
+
+- Extended selected digital Latin editorial review to the final 20 chapters (221 paragraphs), recording 57 replacements/refinements and 32 note groups. Preserved ancient biblical variants, identified the probable gap in LII.13, and documented the distinctive anthropology and New Prophecy language.
+- Verified the saved complete text: 63 chapter headings and 626 sequential nonempty paragraph markers. The recorded digital editorial pass now covers all chapters: 185 replacements/refinements, 92 groups of notes.
+- Corpus register: 7 distinct works, 208 chapters, 2,203 paragraphs in completed editorial blocks. Next De baptismo I–XX. Coverage denotes selected digital editorial review, not exhaustive critical collation or independent philological verification.
