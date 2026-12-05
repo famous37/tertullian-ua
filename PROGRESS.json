@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem IV.9–10; remaining sequential Latin collation II–III",
+    "next": "Adversus Marcionem IV.15–16; remaining sequential collation II–III",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -398,18 +398,27 @@
       "scope": "Selected corrections across all five canonical files; not counted as completed editorial block or full collation."
     },
     "marcion_iv_in_progress": {
-      "work": "Adversus Marcionem IV.1–8",
-      "source": "The Latin Library; Evans 1972 full text inaccessible during this pass",
-      "canonical_files_checked": 2,
-      "chapter_headings_checked": 8,
-      "paragraph_markers_checked": 62,
-      "text_replacements": 16,
+      "work": "Adversus Marcionem IV.1–14",
+      "source": "The Latin Library (IV.1–8); Evans 1972 Latin and English mirror at Roger Pearse and The Latin Library (IV.9–14)",
+      "canonical_files_checked": 5,
+      "chapter_headings_checked": 14,
+      "paragraph_markers_checked": 144,
+      "text_replacements": 36,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
       "date": "2026-12-05",
-      "notes": "notes/Adversus_Marcionem_IV_I-VIII_editorial_2026-12-05.md",
+      "notes": [
+        "notes/Adversus_Marcionem_IV_I-VIII_editorial_2026-12-05.md",
+        "notes/Adversus_Marcionem_IV_IX-XIV_editorial_2026-12-05.md"
+      ],
       "scope": "Selected digital Latin editorial review; aggregate unchanged; full critical collation pending",
-      "next": "IV.9–10"
+      "next": "IV.15–16",
+      "latest_batch": {
+        "chapters": 6,
+        "paragraphs": 82,
+        "text_replacements": 20,
+        "note_groups": 11
+      }
     }
   },
   "outside_original_archive": [
