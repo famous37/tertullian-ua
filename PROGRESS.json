@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Iudaeos IX–XIV: digital Latin editorial pass",
+  "next_action": "Scorpiace: repeat digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -115,9 +115,9 @@
     "scope": "filename ranges, not complete textual verification"
   },
   "editorial_review": {
-    "digital_latin_collated_works": 4,
-    "digital_latin_collated_paragraphs": 1237,
-    "digital_latin_collated_chapters": 116,
+    "digital_latin_collated_works": 5,
+    "digital_latin_collated_paragraphs": 1428,
+    "digital_latin_collated_chapters": 130,
     "completed": [
       {
         "work": "Ad Scapulam",
@@ -180,27 +180,31 @@
         "independent_review_pending": true,
         "notes": "notes/De_idololatria_editorial_2026-12-05.md",
         "scope": "digital editorial pass; unresolved X.2–3 and XXIII.1, 5 flagged"
+      },
+      {
+        "work": "Adversus Iudaeos",
+        "source": "H. Tränkle (1964), Tertullian Project digital transcription; selected Evans 1972 Adversus Marcionem III parallels",
+        "chapters": 14,
+        "paragraphs": 191,
+        "translation_refinements": 104,
+        "additional_note_groups": 38,
+        "numbering_errors": 0,
+        "empty_paragraphs": 0,
+        "date": "2026-12-05",
+        "printed_apparatus_pending": true,
+        "independent_review_pending": true,
+        "scope": "recorded digital editorial pass, selected Latin readings and parallels; not exhaustive line-by-line independent collation",
+        "notes": "notes/Adversus_Iudaeos_editorial_2026-12-05.md",
+        "latest_batch": {
+          "chapters": 6,
+          "paragraphs": 107,
+          "translation_refinements": 48,
+          "additional_note_groups": 18
+        }
       }
     ],
-    "next": "Adversus Iudaeos IX–XIV: digital Latin editorial pass",
-    "in_progress": {
-      "work": "Adversus Iudaeos",
-      "source": "Hermann Tränkle 1964, Tertullian Project digital transcription, CCSL paragraph numbering",
-      "completed_chapters": 8,
-      "total_chapters": 14,
-      "completed_paragraphs": 84,
-      "total_paragraphs": 191,
-      "translation_refinements": 56,
-      "additional_note_groups": 20,
-      "numbering_errors": 0,
-      "empty_paragraphs": 0,
-      "latest_range": "I–VIII",
-      "next_range": "IX–XIV",
-      "notes": "notes/Adversus_Iudaeos_editorial_2026-12-05.md",
-      "date": "2026-12-05",
-      "printed_apparatus_pending": true,
-      "independent_review_pending": true
-    }
+    "next": "Scorpiace: repeat digital Latin editorial pass",
+    "in_progress": null
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
