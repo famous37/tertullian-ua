@@ -78,3 +78,10 @@
 - 84 paragraphs in 8 chapters compared with the digital Tränkle Latin text; 56 recorded replacements, 20 groups of separate editorial notes including one prospective note on IX–XIV.
 - All 14 chapter headings and 191 paragraph markers checked for sequence and nonempty text. Daniel 9 editorial supplements distinguished in VIII.5–6; authorial chronology retained.
 - Next: IX–XIV (107 paragraphs), comparison with Adversus Marcionem III; full printed apparatus and independent review pending.
+
+## 2026-12-05 — Adversus Iudaeos IX–XIV editorial pass
+
+- Reviewed the remaining 107 paragraphs in six chapters, with selected checks against Tränkle's digital Latin and Evans, Adversus Marcionem III; applied 48 replacements and added 18 editorial note groups.
+- All 14 chapters and 191 paragraph markers checked after saving, with zero numbering errors or empty paragraphs.
+- Recorded digital editorial pass complete: 104 replacements and 38 note groups in total. Exhaustive printed apparatus collation and independent review remain pending.
+- Corpus recorded digital review: 5 distinct works, 130 chapters, 1,428 paragraphs. Next: Scorpiace.
