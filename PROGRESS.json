@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "De resurrectione carnis XXIII–LXIII: continue digital Latin editorial pass",
+  "next_action": "De resurrectione carnis XLIV–LXIII: continue digital Latin editorial pass",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -224,23 +224,30 @@
         }
       }
     ],
-    "next": "De resurrectione carnis XXIII–LXIII: continue digital Latin editorial pass",
+    "next": "De resurrectione carnis XLIV–LXIII: continue digital Latin editorial pass",
     "in_progress": {
       "work": "De resurrectione carnis",
       "source": "Ernest Evans, SPCK 1960, digital Latin and apparatus; Latin Library continuous transcription",
-      "range": "I–XXII",
-      "chapters": 22,
+      "range": "I–XLIII",
+      "chapters": 43,
       "total_chapters": 63,
-      "paragraphs": 190,
+      "paragraphs": 405,
       "total_paragraphs": 626,
-      "translation_refinements": 57,
-      "additional_note_groups": 32,
+      "translation_refinements": 128,
+      "additional_note_groups": 60,
       "scope": "Selected digital Latin readings and editorial refinements; not exhaustive independent paragraph-by-paragraph collation. Coverage counts are the size of reviewed chapter blocks.",
       "notes": "notes/De_resurrectione_carnis_editorial_2026-12-05.md",
       "printed_apparatus_pending": true,
       "independent_review_pending": true,
-      "next": "XXIII–LXIII",
-      "date": "2026-12-05"
+      "next": "XLIV–LXIII",
+      "date": "2026-12-05",
+      "latest_batch": {
+        "range": "XXIII–XLIII",
+        "chapters": 21,
+        "paragraphs": 215,
+        "translation_refinements": 71,
+        "additional_note_groups": 28
+      }
     }
   },
   "outside_original_archive": [
