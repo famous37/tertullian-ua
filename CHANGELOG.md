@@ -72,3 +72,9 @@
 - Digital Reifferscheid-based Latin and selected apparatus checked; XIV.5 lacuna preserved, XVIII.8 corrected.
 - X.2–3 and XXIII.1, 5 remain flagged for printed Waszink–van Winden collation and independent review.
 - Corpus digital review: 4 distinct works, 116 chapters, 1,237 recorded paragraphs. Next: Adversus Iudaeos I–XIV.
+
+## 2026-12-05 — Adversus Iudaeos I–VIII editorial pass
+
+- 84 paragraphs in 8 chapters compared with the digital Tränkle Latin text; 56 recorded replacements, 20 groups of separate editorial notes including one prospective note on IX–XIV.
+- All 14 chapter headings and 191 paragraph markers checked for sequence and nonempty text. Daniel 9 editorial supplements distinguished in VIII.5–6; authorial chronology retained.
+- Next: IX–XIV (107 paragraphs), comparison with Adversus Marcionem III; full printed apparatus and independent review pending.
