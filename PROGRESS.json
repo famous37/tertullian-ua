@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Marcionem II: continue Latin editorial pass of remaining passages",
+  "next_action": "Adversus Marcionem II remaining comparison and III.8–12",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -365,22 +365,35 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem II: continue Latin editorial pass of remaining passages",
+    "next": "Adversus Marcionem II remaining comparison and III.8–12",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
       "canonical_files_checked": 4,
       "chapter_headings_checked": 29,
       "paragraph_markers_checked": 142,
-      "text_replacements": 22,
+      "text_replacements": 46,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
       "date": "2026-12-05",
       "notes": "notes/Adversus_Marcionem_II_editorial_2026-12-05.md",
-      "scope": "Targeted corrections across all four canonical files, not yet a chapter-by-chapter editorial pass; excluded from completed-block counters.",
-      "next": "Continue selected Latin review of remaining passages in book II."
+      "scope": "Two targeted digital Latin editorial passes in four canonical files; 29 chapters and 142 markers structurally verified; full sequential review pending. Counts are operations, including refinements.",
+      "next": "Complete remaining book II Latin comparison"
     },
-    "marcion_books_editorially_reviewed": 1
+    "marcion_books_editorially_reviewed": 1,
+    "additional_in_progress": {
+      "work": "Adversus Marcionem III.1–7",
+      "source": "Evans 1972, selected digital Latin readings",
+      "canonical_files_checked": 1,
+      "chapter_headings_checked": 7,
+      "paragraph_markers_checked": 37,
+      "text_replacements": 25,
+      "numbering_errors": 0,
+      "empty_paragraphs": 0,
+      "notes": "notes/Adversus_Marcionem_III_I-VII_editorial_2026-12-05.md",
+      "next": "III.8–12",
+      "scope": "Targeted corrections; not counted as completed editorial block"
+    }
   },
   "outside_original_archive": [
     "De exhortatione castitatis",
