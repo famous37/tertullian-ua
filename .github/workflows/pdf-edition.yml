@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'CORPUS_MANIFEST.json'
+      - 'translations/uk/**'
+      - 'notes/**'
       - 'tools/build_pdf_edition.py'
       - '.github/workflows/pdf-edition.yml'
 permissions:

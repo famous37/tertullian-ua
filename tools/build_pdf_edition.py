@@ -32,6 +32,7 @@ styles={
  "small":st("small",fontName="UI",fontSize=8.1,leading=13,textColor=MUT,spaceAfter=7),
 }
 TITLE={
+"De virginibus velandis":"Про покривання дів","De exhortatione castitatis":"Заклик до цнотливості","De fuga in persecutione":"Про втечу під час гонінь","De ieiunio adversus psychicos":"Про піст, проти душевних","De monogamia":"Про одношлюбність",
 "Apologeticum":"Апологетик","Ad Scapulam":"До Скапули","Ad nationes":"До язичників","De idololatria":"Про ідолопоклонство","Adversus Iudaeos":"Проти юдеїв","Scorpiace":"Скорпіак, або Протиотрута від ужалення скорпіонів","De resurrectione carnis":"Про воскресіння плоті","De baptismo":"Про хрещення","De carne Christi":"Про плоть Христа","De praescriptione haereticorum":"Про прескрипцію проти єретиків","De testimonio animae":"Про свідчення душі","Adversus Valentinianos":"Проти валентиніан","Adversus Hermogenem":"Проти Гермогена","Adversus Marcionem":"Проти Маркіона","Adversus Praxean":"Проти Праксея","De corona":"Про вінок воїна","De anima":"Про душу","De cultu feminarum":"Про жіноче вбрання","De spectaculis":"Про видовища","De oratione":"Про молитву","De pallio":"Про плащ","De paenitentia":"Про покаяння","De patientia":"Про терпіння","De pudicitia":"Про цнотливість","Ad uxorem":"До дружини","Ad martyras":"До мучеників"}
 ROM=re.compile(r"^(?:РОЗДІЛ\s+)?([IVXLCDM]+)\.?\s*$",re.I)
 EXTRA=re.compile(r"^ФУЛЬДСЬКИЙ ФРАГМЕНТ",re.I)
@@ -170,7 +171,8 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument("--out",default="dist/pdf");parser.add_argument("--commit",default="local");parser.add_argument("--only");a=parser.parse_args()
     out=ROOT/a.out;out.mkdir(parents=True,exist_ok=True)
     books=out/"books";works=out/"works";books.mkdir(exist_ok=True);works.mkdir(exist_ok=True)
-    units=json.loads((ROOT/"CORPUS_MANIFEST.json").read_text())["units"]
+    manifest=json.loads((ROOT/"CORPUS_MANIFEST.json").read_text(encoding="utf-8"))
+    units=manifest["units"]
     grouped=collections.defaultdict(list)
     for u in units:grouped[base_name(u["title"])].append(u)
     # Note files remain separate from the translation; match exact work prefix.
@@ -194,8 +196,8 @@ def main():
         else:r=make_pdf(path,us,relevant(us),a.commit)
         r["category"]="work";results.append(r);print(json.dumps(r,ensure_ascii=False),flush=True)
     if not a.only:
-        assert len(units)==33 and len(grouped)==26 and len(results)==59
-        assert sum(r["chapters"] for r in results if r["category"]=="book")==796
+        assert len(units)==manifest["book_units"] and len(grouped)==manifest["distinct_works"] and len(results)==len(units)+len(grouped)
+        assert sum(r["chapters"] for r in results if r["category"]=="book")==manifest["expected_chapters"]
     (out/"catalog.json").write_text(json.dumps({"source_commit":a.commit,"editions":results},ensure_ascii=False,indent=2),encoding="utf-8")
     lines=["# Тертуліан — українське PDF-видання","","Книжковий формат A5. Інтерактивний зміст, закладки, повернення до змісту, пошук тексту.",""]
     for category,label in [("work","Цілісні твори"),("book","Окремі книги")]:
