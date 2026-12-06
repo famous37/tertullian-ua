@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Supplementary corpus: De fuga in persecutione; separate ongoing sequential Latin collation of Adversus Marcionem.",
+  "next_action": "Supplementary corpus: De ieiunio adversus psychicos; separate ongoing sequential Latin collation of Adversus Marcionem.",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -536,7 +536,7 @@
   "supplementary_corpus": {
     "date": "2026-12-06",
     "target_distinct_works": 31,
-    "complete_distinct_works": 28,
+    "complete_distinct_works": 29,
     "original_archive_distinct_works": 26,
     "additional_completed_works": [
       {
@@ -565,14 +565,27 @@
         "notes": "notes/De_exhortatione_castitatis_I-XIII_2026-12-06.md",
         "source": "Claudio Moreschini, Sources Chrétiennes 319 (1985)",
         "status": "translation_complete_structural_audit_complete_critical_collation_pending"
+      },
+      {
+        "title": "De fuga in persecutione",
+        "position": 30,
+        "chapters": 14,
+        "paragraphs": 83,
+        "files": [
+          "translations/uk/30_De_fuga_in_persecutione_I-V_UA.txt",
+          "translations/uk/30_De_fuga_in_persecutione_VI-XI_UA.txt",
+          "translations/uk/30_De_fuga_in_persecutione_XII-XIV_UA.txt"
+        ],
+        "notes": "notes/De_fuga_in_persecutione_I-XIV_2026-12-06.md",
+        "source": "V. Bulhart, CSEL 76 (1957)",
+        "status": "translation_complete_structural_audit_complete_critical_collation_pending"
       }
     ],
     "remaining": [
-      "De fuga in persecutione",
       "De ieiunio adversus psychicos",
       "De monogamia"
     ],
-    "combined_chapters": 826,
-    "combined_reported_paragraphs": 6382
+    "combined_chapters": 840,
+    "combined_reported_paragraphs": 6465
   }
 }
