@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Adversus Marcionem IV.1–6; remaining sequential Latin collation II–III",
+  "next_action": "Supplementary corpus: De exhortatione castitatis; separate ongoing sequential Latin collation of Adversus Marcionem.",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -532,5 +532,35 @@
     "De ieiunio adversus psychicos",
     "De monogamia",
     "De virginibus velandis"
-  ]
+  ],
+  "supplementary_corpus": {
+    "date": "2026-12-06",
+    "target_distinct_works": 31,
+    "complete_distinct_works": 27,
+    "original_archive_distinct_works": 26,
+    "additional_completed_works": [
+      {
+        "title": "De virginibus velandis",
+        "position": 28,
+        "chapters": 17,
+        "paragraphs": 130,
+        "files": [
+          "translations/uk/28_De_virginibus_velandis_I-V_UA.txt",
+          "translations/uk/28_De_virginibus_velandis_VI-XI_UA.txt",
+          "translations/uk/28_De_virginibus_velandis_XII-XVII_UA.txt"
+        ],
+        "notes": "notes/De_virginibus_velandis_I-XVII_2026-12-06.md",
+        "source": "Bulhart, CSEL 76 (1957)",
+        "status": "translation_complete_structural_audit_complete_critical_collation_pending"
+      }
+    ],
+    "remaining": [
+      "De exhortatione castitatis",
+      "De fuga in persecutione",
+      "De ieiunio adversus psychicos",
+      "De monogamia"
+    ],
+    "combined_chapters": 813,
+    "combined_reported_paragraphs": 6314
+  }
 }
