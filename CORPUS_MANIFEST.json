@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "audit_date": "2026-12-06",
-  "scope": "Repository tree and declared filename chapter spans; not a full textual collation. Single whole-book files 02, 25, 26 assigned expected ranges by catalog; 02 and 25 headings separately checked. Aggregated Marcion I–IV verified equivalent to canonical chapter bodies on 2026-12-06; excluded from canonical ingestion to prevent duplication. Byte sizes are from original structural audit, not current file sizes. Supplementary position 28 De virginibus velandis: all 17 chapter headings and 130 numbered paragraphs reread after save; source is Bulhart 1957. Original archive comprises positions 1–27. Supplementary position 29 De exhortatione castitatis: 13 chapter headings and 68 sequential paragraphs reread after save; source Moreschini 1985; full apparatus collation pending. Supplementary position 30 De fuga in persecutione: 14 chapters, 83 numbered paragraphs reread after save; Bulhart 1957, selected apparatus readings checked.",
-  "archive_positions": 30,
-  "distinct_works": 29,
-  "book_units": 36,
-  "translation_txt_files": 176,
-  "canonical_files": 172,
-  "expected_chapters": 840,
+  "scope": "Repository tree and declared filename chapter spans; not a full textual collation. Single whole-book files 02, 25, 26 assigned expected ranges by catalog; 02 and 25 headings separately checked. Aggregated Marcion I–IV verified equivalent to canonical chapter bodies on 2026-12-06; excluded from canonical ingestion to prevent duplication. Byte sizes are from original structural audit, not current file sizes. Supplementary position 28 De virginibus velandis: all 17 chapter headings and 130 numbered paragraphs reread after save; source is Bulhart 1957. Original archive comprises positions 1–27. Supplementary position 29 De exhortatione castitatis: 13 chapter headings and 68 sequential paragraphs reread after save; source Moreschini 1985; full apparatus collation pending. Supplementary position 30 De fuga in persecutione: 14 chapters, 83 numbered paragraphs reread after save; Bulhart 1957, selected apparatus readings checked. Supplementary position 31 De ieiunio adversus psychicos: 17 chapters and 112 numbered paragraphs reread after save; Reifferscheid and Wissowa 1890 digital Latin text.",
+  "archive_positions": 31,
+  "distinct_works": 30,
+  "book_units": 37,
+  "translation_txt_files": 179,
+  "canonical_files": 175,
+  "expected_chapters": 857,
   "units": [
     {
       "title": "Apologeticum",
@@ -1458,6 +1458,35 @@
           "first": 12,
           "last": 14,
           "bytes": 21098
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De ieiunio adversus psychicos",
+      "archive_position": 31,
+      "expected_chapters": 17,
+      "files": [
+        {
+          "path": "translations/uk/31_De_ieiunio_adversus_psychicos_I-VI_UA.txt",
+          "first": 1,
+          "last": 6,
+          "bytes": 26744
+        },
+        {
+          "path": "translations/uk/31_De_ieiunio_adversus_psychicos_VII-X_UA.txt",
+          "first": 7,
+          "last": 10,
+          "bytes": 25471
+        },
+        {
+          "path": "translations/uk/31_De_ieiunio_adversus_psychicos_XI-XVII_UA.txt",
+          "first": 11,
+          "last": 17,
+          "bytes": 31956
         }
       ],
       "alternate_aggregate_files": [],
