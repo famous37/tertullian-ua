@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Supplementary corpus: De monogamia; separate ongoing sequential Latin collation of Adversus Marcionem.",
+  "next_action": "All planned 31 distinct works translated; continue sequential source-language collation, biblical-reference verification, and independent review.",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -536,7 +536,7 @@
   "supplementary_corpus": {
     "date": "2026-12-06",
     "target_distinct_works": 31,
-    "complete_distinct_works": 30,
+    "complete_distinct_works": 31,
     "original_archive_distinct_works": 26,
     "additional_completed_works": [
       {
@@ -593,12 +593,25 @@
         "notes": "notes/De_ieiunio_adversus_psychicos_I-XVII_2026-12-06.md",
         "source": "Reifferscheid and Wissowa, CSEL 20 (1890)",
         "status": "translation_complete_structural_audit_complete_critical_collation_pending"
+      },
+      {
+        "title": "De monogamia",
+        "position": 32,
+        "chapters": 17,
+        "paragraphs": 153,
+        "files": [
+          "translations/uk/32_De_monogamia_I-VI_UA.txt",
+          "translations/uk/32_De_monogamia_VII-X_UA.txt",
+          "translations/uk/32_De_monogamia_XI-XIII_UA.txt",
+          "translations/uk/32_De_monogamia_XIV-XVII_UA.txt"
+        ],
+        "notes": "notes/De_monogamia_I-XVII_2026-12-06.md",
+        "source": "V. Bulhart, CSEL 76 (1957)",
+        "status": "translation_complete_structural_audit_complete_critical_collation_pending"
       }
     ],
-    "remaining": [
-      "De monogamia"
-    ],
-    "combined_chapters": 857,
-    "combined_reported_paragraphs": 6577
+    "remaining": [],
+    "combined_chapters": 874,
+    "combined_reported_paragraphs": 6730
   }
 }
