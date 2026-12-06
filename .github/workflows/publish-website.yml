@@ -1,0 +1,35 @@
+name: Publish Tertullian website
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'reader/**', 'PROGRESS.json', 'CORPUS_MANIFEST.json', 'CHANGELOG.md', '.github/workflows/publish-website.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: tertullian-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify reader and prepare website
+        run: |
+          set -euo pipefail
+          node --check reader/loader.js
+          mkdir -p _site
+          cp index.html PROGRESS.json CORPUS_MANIFEST.json CHANGELOG.md _site/
+          cp -r reader _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment
