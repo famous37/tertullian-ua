@@ -13,7 +13,7 @@
   "last_completed_work": "Ad uxorem",
   "last_completed_work_chapters": 16,
   "current_work_status": "translation_complete_critical_collation_pending",
-  "next_action": "Supplementary corpus: De exhortatione castitatis; separate ongoing sequential Latin collation of Adversus Marcionem.",
+  "next_action": "Supplementary corpus: De fuga in persecutione; separate ongoing sequential Latin collation of Adversus Marcionem.",
   "pending_latin_collation": [
     "Adversus Hermogenem I–XLV: printed apparatus and independent review",
     "Adversus Marcionem I.1–12: full apparatus and independent review",
@@ -536,7 +536,7 @@
   "supplementary_corpus": {
     "date": "2026-12-06",
     "target_distinct_works": 31,
-    "complete_distinct_works": 27,
+    "complete_distinct_works": 28,
     "original_archive_distinct_works": 26,
     "additional_completed_works": [
       {
@@ -552,15 +552,27 @@
         "notes": "notes/De_virginibus_velandis_I-XVII_2026-12-06.md",
         "source": "Bulhart, CSEL 76 (1957)",
         "status": "translation_complete_structural_audit_complete_critical_collation_pending"
+      },
+      {
+        "title": "De exhortatione castitatis",
+        "position": 29,
+        "chapters": 13,
+        "paragraphs": 68,
+        "files": [
+          "translations/uk/29_De_exhortatione_castitatis_I-VI_UA.txt",
+          "translations/uk/29_De_exhortatione_castitatis_VII-XIII_UA.txt"
+        ],
+        "notes": "notes/De_exhortatione_castitatis_I-XIII_2026-12-06.md",
+        "source": "Claudio Moreschini, Sources Chrétiennes 319 (1985)",
+        "status": "translation_complete_structural_audit_complete_critical_collation_pending"
       }
     ],
     "remaining": [
-      "De exhortatione castitatis",
       "De fuga in persecutione",
       "De ieiunio adversus psychicos",
       "De monogamia"
     ],
-    "combined_chapters": 813,
-    "combined_reported_paragraphs": 6314
+    "combined_chapters": 826,
+    "combined_reported_paragraphs": 6382
   }
 }
