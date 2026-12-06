@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "audit_date": "2026-12-06",
-  "scope": "Repository tree and declared filename chapter spans; not a full textual collation. Single whole-book files 02, 25, 26 assigned expected ranges by catalog; 02 and 25 headings separately checked. Aggregated Marcion I–IV verified equivalent to canonical chapter bodies on 2026-12-06; excluded from canonical ingestion to prevent duplication. Byte sizes are from original structural audit, not current file sizes. Supplementary position 28 De virginibus velandis: all 17 chapter headings and 130 numbered paragraphs reread after save; source is Bulhart 1957. Original archive comprises positions 1–27. Supplementary position 29 De exhortatione castitatis: 13 chapter headings and 68 sequential paragraphs reread after save; source Moreschini 1985; full apparatus collation pending.",
-  "archive_positions": 29,
-  "distinct_works": 28,
-  "book_units": 35,
-  "translation_txt_files": 173,
-  "canonical_files": 169,
-  "expected_chapters": 826,
+  "scope": "Repository tree and declared filename chapter spans; not a full textual collation. Single whole-book files 02, 25, 26 assigned expected ranges by catalog; 02 and 25 headings separately checked. Aggregated Marcion I–IV verified equivalent to canonical chapter bodies on 2026-12-06; excluded from canonical ingestion to prevent duplication. Byte sizes are from original structural audit, not current file sizes. Supplementary position 28 De virginibus velandis: all 17 chapter headings and 130 numbered paragraphs reread after save; source is Bulhart 1957. Original archive comprises positions 1–27. Supplementary position 29 De exhortatione castitatis: 13 chapter headings and 68 sequential paragraphs reread after save; source Moreschini 1985; full apparatus collation pending. Supplementary position 30 De fuga in persecutione: 14 chapters, 83 numbered paragraphs reread after save; Bulhart 1957, selected apparatus readings checked.",
+  "archive_positions": 30,
+  "distinct_works": 29,
+  "book_units": 36,
+  "translation_txt_files": 176,
+  "canonical_files": 172,
+  "expected_chapters": 840,
   "units": [
     {
       "title": "Apologeticum",
@@ -1429,6 +1429,35 @@
           "first": 7,
           "last": 13,
           "bytes": 28086
+        }
+      ],
+      "alternate_aggregate_files": [],
+      "missing_chapters": [],
+      "overlap_chapters": [],
+      "outside_range": []
+    },
+    {
+      "title": "De fuga in persecutione",
+      "archive_position": 30,
+      "expected_chapters": 14,
+      "files": [
+        {
+          "path": "translations/uk/30_De_fuga_in_persecutione_I-V_UA.txt",
+          "first": 1,
+          "last": 5,
+          "bytes": 25615
+        },
+        {
+          "path": "translations/uk/30_De_fuga_in_persecutione_VI-XI_UA.txt",
+          "first": 6,
+          "last": 11,
+          "bytes": 25911
+        },
+        {
+          "path": "translations/uk/30_De_fuga_in_persecutione_XII-XIV_UA.txt",
+          "first": 12,
+          "last": 14,
+          "bytes": 21098
         }
       ],
       "alternate_aggregate_files": [],
