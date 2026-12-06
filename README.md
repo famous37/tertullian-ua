@@ -20,6 +20,7 @@
 | --- | --- |
 | Зведене українське PDF-видання | [Публікація у Telegram](https://t.me/orthodox_ukr/82/126) |
 | Android — актуальна стабільна версія | [Завантажити застосунок (APK / AAB)](https://github.com/famous37/tertullian-android/releases/latest) |
+| Браузерна версія | [Читати онлайн](https://famous37.github.io/tertullian-ua/reader/) |
 | Окремі твори та книги у PDF | [Збірки PDF-видання](https://github.com/famous37/tertullian-ua/actions/workflows/pdf-edition.yml) (артефакти доступні після входу в GitHub протягом строку зберігання) |
 | Українські тексти | [Бібліотека творів](translations/uk/) |
 | Вебсторінка проєкту | [Стан корпусу](https://famous37.github.io/tertullian-ua/) |
