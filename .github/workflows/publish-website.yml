@@ -2,7 +2,7 @@ name: Publish Tertullian website
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'reader/**', 'PROGRESS.json', 'CORPUS_MANIFEST.json', 'CHANGELOG.md', '.github/workflows/publish-website.yml']
+    paths: ['index.html', 'editorial.html', 'reader/**', 'PROGRESS.json', 'CORPUS_MANIFEST.json', 'CHANGELOG.md', '.github/workflows/publish-website.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,7 +24,7 @@ jobs:
           set -euo pipefail
           node --check reader/loader.js
           mkdir -p _site
-          cp index.html PROGRESS.json CORPUS_MANIFEST.json CHANGELOG.md _site/
+          cp index.html editorial.html PROGRESS.json CORPUS_MANIFEST.json CHANGELOG.md _site/
           cp -r reader _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
