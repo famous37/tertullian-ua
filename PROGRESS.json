@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem I.13–21: sequential paragraph-by-paragraph Latin comparison",
+    "next": "Adversus Marcionem I.22–29: sequential paragraph-by-paragraph Latin comparison",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -506,24 +506,50 @@
       }
     },
     "marcion_sequential_review": {
-      "date": "2026-12-06",
-      "source": "Evans 1972 Book I Latin and visible digital apparatus, pp. 2–32",
+      "date": "2026-12-14",
+      "source": "Evans 1972 Book I Latin (I.1–12); The Latin Library digital Latin (I.13–21)",
       "book": "I",
-      "range": "I.1–12",
-      "chapters": 12,
-      "paragraphs": 67,
+      "range": "I.1–21",
+      "chapters": 21,
+      "paragraphs": 112,
       "total_chapters": 146,
       "total_paragraphs": 1190,
-      "text_replacement_operations": 24,
-      "restored_omitted_clauses": 1,
+      "text_replacement_operations": 32,
+      "restored_omitted_clauses": 2,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
       "aggregate_resynchronized": true,
       "notes": [
-        "notes/Adversus_Marcionem_I_I-XII_sequential_2026-12-06.md"
+        "notes/Adversus_Marcionem_I_I-XII_sequential_2026-12-06.md",
+        "notes/Adversus_Marcionem_I_XIII-XXI_sequential_2026-12-14.md"
       ],
-      "next": "I.13–21",
-      "scope": "Sequential comparison of each of 67 paragraphs in this range; independent review and complete printed apparatus pending"
+      "next": "I.22–29",
+      "scope": "Sequential comparison of each paragraph in I.1–21 (I.1–12 Evans; I.13–21 The Latin Library); independent review and complete printed apparatus pending",
+      "blocks": [
+        {
+          "range": "I.1–12",
+          "date": "2026-12-06",
+          "source": "Evans 1972 Book I Latin and visible digital apparatus, pp. 2–32",
+          "chapters": 12,
+          "paragraphs": 67,
+          "text_replacement_operations": 24,
+          "notes": "notes/Adversus_Marcionem_I_I-XII_sequential_2026-12-06.md"
+        },
+        {
+          "range": "I.13–21",
+          "date": "2026-12-14",
+          "source": "The Latin Library digital Latin (CLTK mirror); Evans 1972 not accessible in session — printed/Evans check pending",
+          "chapters": 9,
+          "paragraphs": 45,
+          "text_replacement_operations": 8,
+          "restored_omitted_clauses": 1,
+          "open_readings": [
+            "I.16.4 notantia/notantes",
+            "I.19.2 Marcionis salutis qui ita voluit"
+          ],
+          "notes": "notes/Adversus_Marcionem_I_XIII-XXI_sequential_2026-12-14.md"
+        }
+      ]
     }
   },
   "outside_original_archive": [
