@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem I.22–29: sequential paragraph-by-paragraph Latin comparison",
+    "next": "Adversus Marcionem II.1–29: sequential paragraph-by-paragraph Latin comparison",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -506,25 +506,26 @@
       }
     },
     "marcion_sequential_review": {
-      "date": "2026-12-14",
-      "source": "Evans 1972 Book I Latin (I.1–12); The Latin Library digital Latin (I.13–21)",
+      "date": "2026-12-16",
+      "source": "Evans 1972 Book I Latin (I.1–12 with visible apparatus; I.13–29 Pearse transcription via The Latin Library)",
       "book": "I",
-      "range": "I.1–21",
-      "chapters": 21,
-      "paragraphs": 112,
+      "range": "I.1–29",
+      "chapters": 29,
+      "paragraphs": 169,
       "total_chapters": 146,
       "total_paragraphs": 1190,
-      "text_replacement_operations": 32,
+      "text_replacement_operations": 38,
       "restored_omitted_clauses": 2,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
       "aggregate_resynchronized": true,
       "notes": [
         "notes/Adversus_Marcionem_I_I-XII_sequential_2026-12-06.md",
-        "notes/Adversus_Marcionem_I_XIII-XXI_sequential_2026-12-14.md"
+        "notes/Adversus_Marcionem_I_XIII-XXI_sequential_2026-12-14.md",
+        "notes/Adversus_Marcionem_I_XXII-XXIX_sequential_2026-12-16.md"
       ],
-      "next": "I.22–29",
-      "scope": "Sequential comparison of each paragraph in I.1–21 (I.1–12 Evans; I.13–21 The Latin Library); independent review and complete printed apparatus pending",
+      "next": "II.1–29",
+      "scope": "Sequential comparison of every paragraph of Book I against Evans 1972; independent review and complete printed apparatus pending",
       "blocks": [
         {
           "range": "I.1–12",
@@ -538,7 +539,7 @@
         {
           "range": "I.13–21",
           "date": "2026-12-14",
-          "source": "The Latin Library digital Latin (CLTK mirror); Evans 1972 not accessible in session — printed/Evans check pending",
+          "source": "Evans 1972 Book I Latin, Roger Pearse transcription via The Latin Library (CLTK mirror); visible apparatus not accessible",
           "chapters": 9,
           "paragraphs": 45,
           "text_replacement_operations": 8,
@@ -548,8 +549,22 @@
             "I.19.2 Marcionis salutis qui ita voluit"
           ],
           "notes": "notes/Adversus_Marcionem_I_XIII-XXI_sequential_2026-12-14.md"
+        },
+        {
+          "range": "I.22–29",
+          "date": "2026-12-16",
+          "source": "Evans 1972 Book I Latin, Roger Pearse transcription via The Latin Library (CLTK mirror); visible apparatus not accessible",
+          "chapters": 8,
+          "paragraphs": 57,
+          "text_replacement_operations": 6,
+          "open_readings": [
+            "I.28.3 suffectura",
+            "I.28.4 substantiam sanctam"
+          ],
+          "notes": "notes/Adversus_Marcionem_I_XXII-XXIX_sequential_2026-12-16.md"
         }
-      ]
+      ],
+      "book_I_sequential_complete": true
     }
   },
   "outside_original_archive": [
