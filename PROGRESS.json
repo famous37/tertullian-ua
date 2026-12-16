@@ -365,7 +365,7 @@
         "notes": "notes/Adversus_Marcionem_I_editorial_2026-12-05.md"
       }
     ],
-    "next": "Adversus Marcionem III.1–24: sequential paragraph-by-paragraph Latin comparison",
+    "next": "Adversus Marcionem IV.1–43: sequential paragraph-by-paragraph Latin comparison",
     "in_progress": {
       "work": "Adversus Marcionem II",
       "source": "Ernest Evans, Oxford 1972, selected digital Latin passages",
@@ -508,14 +508,14 @@
     },
     "marcion_sequential_review": {
       "date": "2026-12-16",
-      "source": "Evans 1972 Latin (I.1–12 with visible apparatus; I.13–II.29 Pearse transcription via The Latin Library)",
+      "source": "Evans 1972 Latin (I.1–12 with visible apparatus; I.13–III.24 Pearse transcription via The Latin Library)",
       "book": "I",
-      "range": "I.1–II.29",
-      "chapters": 58,
-      "paragraphs": 311,
+      "range": "I.1–III.24",
+      "chapters": 82,
+      "paragraphs": 473,
       "total_chapters": 146,
       "total_paragraphs": 1190,
-      "text_replacement_operations": 50,
+      "text_replacement_operations": 54,
       "restored_omitted_clauses": 2,
       "numbering_errors": 0,
       "empty_paragraphs": 0,
@@ -524,10 +524,11 @@
         "notes/Adversus_Marcionem_I_I-XII_sequential_2026-12-06.md",
         "notes/Adversus_Marcionem_I_XIII-XXI_sequential_2026-12-14.md",
         "notes/Adversus_Marcionem_I_XXII-XXIX_sequential_2026-12-16.md",
-        "notes/Adversus_Marcionem_II_sequential_2026-12-16.md"
+        "notes/Adversus_Marcionem_II_sequential_2026-12-16.md",
+        "notes/Adversus_Marcionem_III_sequential_2026-12-16.md"
       ],
-      "next": "III.1–24",
-      "scope": "Sequential comparison of every paragraph of Books I–II against Evans 1972; independent review and complete printed apparatus pending",
+      "next": "IV.1–43",
+      "scope": "Sequential comparison of every paragraph of Books I–III against Evans 1972; independent review and complete printed apparatus pending",
       "blocks": [
         {
           "range": "I.1–12",
@@ -575,12 +576,24 @@
           "canonical_files": 4,
           "aggregate_resynchronized": true,
           "notes": "notes/Adversus_Marcionem_II_sequential_2026-12-16.md"
+        },
+        {
+          "range": "III.1–24",
+          "date": "2026-12-16",
+          "source": "Evans 1972 Book III Latin, Roger Pearse transcription via The Latin Library (CLTK mirror); visible apparatus not accessible",
+          "chapters": 24,
+          "paragraphs": 162,
+          "text_replacement_operations": 4,
+          "canonical_files": 5,
+          "aggregate_resynchronized": true,
+          "notes": "notes/Adversus_Marcionem_III_sequential_2026-12-16.md"
         }
       ],
       "book_I_sequential_complete": true,
       "books_sequential_complete": [
         "I",
-        "II"
+        "II",
+        "III"
       ]
     }
   },
